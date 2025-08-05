@@ -1,0 +1,71 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2406                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : 630d60de3b-20240620 OPENFOAM=2406 version=v2406
+Arch   : "LSB;label=32;scalar=64"
+Exec   : inoculumGenerator -patch top -nbcells 32 -xmin 0.00012096
+Date   : Aug 05 2025
+Time   : 00:53:00
+Host   : Andres
+PID    : 4238
+I/O    : uncollated
+Case   : /home/andres/hito2/casos/2d-parallel
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+box: [0.00012096,inf] [-inf,inf] [-inf,inf]
+
+Create time
+
+Create mesh for time = 0
+
+Patch: top
+type            patch;
+nFaces          512;
+startFace       64960;
+
+32637
+32620
+32488
+32712
+32370
+32456
+32690
+32719
+32452
+32642
+32746
+32677
+32446
+32754
+32646
+32417
+32493
+32753
+32731
+32540
+32454
+32487
+32400
+32525
+32666
+32449
+32659
+32630
+32613
+32529
+32483
+32334
+
+32 cells inoculated in system/topoSetDict
+
+End
+

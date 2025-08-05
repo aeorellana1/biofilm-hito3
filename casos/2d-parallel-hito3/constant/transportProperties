@@ -1,0 +1,56 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2006                                 |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    location    "constant";
+    object      transportProperties;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+
+transportModel  Newtonian;
+
+nu                   1.0e-06;
+
+biofilmPermeability  1.0e-12;
+
+biofilmPorosity      0.3;
+
+d1    1.6e-09;
+
+mmax  40;
+
+c0    2e-03;
+
+mum   1.5e-05;
+
+Yxs   0.045;
+
+ms    3e-05;
+
+Ks    1.5e-05;
+
+eps   1e-04;
+
+a     4;
+
+b     4;
+
+// Hito 3 – Nitrato y Nitrito
+
+d2f       1e-10;          // Difusión biomasa (m²/s)
+
+mumNO3    7.75e-8;        // Máx. tasa crecimiento con NO3 (s⁻¹)
+KsNO3     3.6e-5;         // Constante Monod NO3 (kg/m³)
+
+mumNO2    6.0e-8;         // Máx. tasa crecimiento con NO2 (s⁻¹)
+KsNO2     2.0e-5;         // Constante Monod NO2 (kg/m³)
+// ************************************************************************* //

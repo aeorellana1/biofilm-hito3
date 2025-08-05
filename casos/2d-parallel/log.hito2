@@ -1,0 +1,3367 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2406                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : 630d60de3b-20240620 OPENFOAM=2406 version=v2406
+Arch   : "LSB;label=32;scalar=64"
+Exec   : hito2 -parallel
+Date   : Aug 05 2025
+Time   : 00:53:02
+Host   : Andres
+PID    : 4251
+I/O    : uncollated
+Case   : /home/andres/hito2/casos/2d-parallel
+nProcs : 6
+Hosts  :
+(
+    (Andres 6)
+)
+Pstream initialized with:
+    floatTransfer      : false
+    maxCommsSize       : 0
+    nProcsSimpleSum    : 0
+    nonBlockingExchange: 0 (tuning: 0)
+    exchange algorithm : 0
+    commsType          : nonBlocking
+    polling iterations : 0
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+
+PIMPLE: Operating solver in PISO mode
+
+Reading field C
+
+Reading field M
+
+Reading transportProperties
+
+Reading parameter d1 
+
+Reading parameter mmax 
+
+Reading parameter c0 
+
+Reading parameter mum 
+
+Reading parameter Yxs 
+
+Reading parameter ms 
+
+Reading parameter Ks 
+
+Reading parameter eps 
+
+Reading parameter a 
+
+Reading parameter b 
+
+Calculating parameters ki 
+
+Calculating parameters Ki 
+
+Reading biofilm permeability
+
+Reading biofilm porosity
+
+Reading field p
+
+Reading field U
+
+Reading/calculating face flux field phi
+
+Selecting incompressible transport model Newtonian
+Selecting turbulence model type laminar
+Selecting laminar stress model Stokes
+No MRF models present
+
+No finite volume options present
+Reading field porosity
+
+Reading field K
+
+Creating averaged mass flux
+
+Courant Number mean: 2.84812e-06 max: 0.00218656
+
+Starting time loop
+
+deltaT = 1e-06
+Time = 1e-06
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 1, Final residual = 0.000338551, No Iterations 8
+time step continuity errors : sum local = 1.92847e-09, global = -4.92693e-11, cumulative = -4.92693e-11
+GAMG:  Solving for p, Initial residual = 0.000626736, Final residual = 9.41514e-07, No Iterations 7
+time step continuity errors : sum local = 6.34515e-09, global = 5.45392e-11, cumulative = 5.26993e-12
+GAMG:  Solving for C, Initial residual = 1, Final residual = 4.814e-18, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 5.10535e-09, Final residual = 7.567e-25, No Iterations 1
+C in [0, 0.00523899]
+M in [0, 0.8]
+ExecutionTime = 0.13 s  ClockTime = 0 s
+
+deltaT = 1.44225e-07
+Time = 1.14422495703e-06
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00291331, Final residual = 2.20594e-06, No Iterations 7
+time step continuity errors : sum local = 2.18738e-10, global = 3.8374e-13, cumulative = 5.65367e-12
+GAMG:  Solving for p, Initial residual = 0.000997824, Final residual = 6.82761e-07, No Iterations 4
+time step continuity errors : sum local = 7.68607e-12, global = 1.85318e-13, cumulative = 5.83899e-12
+GAMG:  Solving for C, Initial residual = 0.0349596, Final residual = 9.60864e-19, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 7.36319e-10, Final residual = 1.40211e-25, No Iterations 1
+C in [0, 0.00599403]
+M in [0, 0.8]
+ExecutionTime = 0.19 s  ClockTime = 0 s
+
+deltaT = 1.34812e-07
+Time = 1.27903705315e-06
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00424086, Final residual = 2.21696e-06, No Iterations 7
+time step continuity errors : sum local = 1.70677e-11, global = -6.44989e-14, cumulative = 5.77449e-12
+GAMG:  Solving for p, Initial residual = 0.00682775, Final residual = 7.39742e-07, No Iterations 6
+time step continuity errors : sum local = 7.54267e-13, global = 2.4082e-14, cumulative = 5.79857e-12
+GAMG:  Solving for C, Initial residual = 0.0287313, Final residual = 4.48191e-18, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 6.88263e-10, Final residual = 7.29442e-26, No Iterations 1
+C in [0, 0.00669938]
+M in [0, 0.8]
+ExecutionTime = 0.23 s  ClockTime = 0 s
+
+deltaT = 1.61775e-07
+Time = 1.4408115685e-06
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.0302244, Final residual = 2.05924e-05, No Iterations 4
+time step continuity errors : sum local = 2.75928e-11, global = 5.60206e-15, cumulative = 5.80417e-12
+GAMG:  Solving for p, Initial residual = 0.00729145, Final residual = 3.47234e-07, No Iterations 6
+time step continuity errors : sum local = 4.33494e-13, global = -1.1131e-15, cumulative = 5.80306e-12
+GAMG:  Solving for C, Initial residual = 0.0307652, Final residual = 3.9963e-18, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 8.25915e-10, Final residual = 5.34151e-26, No Iterations 1
+C in [0, 0.00754514]
+M in [0, 0.8]
+ExecutionTime = 0.28 s  ClockTime = 0 s
+
+deltaT = 1.94129e-07
+Time = 1.63494098692e-06
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.0163636, Final residual = 8.56342e-06, No Iterations 4
+time step continuity errors : sum local = 1.47748e-11, global = -4.70993e-13, cumulative = 5.33206e-12
+GAMG:  Solving for p, Initial residual = 0.00705941, Final residual = 3.94082e-07, No Iterations 6
+time step continuity errors : sum local = 6.54518e-13, global = 7.64365e-16, cumulative = 5.33283e-12
+GAMG:  Solving for C, Initial residual = 0.0326908, Final residual = 3.92227e-18, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 9.91099e-10, Final residual = 1.96129e-25, No Iterations 1
+C in [0, 0.00855905]
+M in [0, 0.8]
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+deltaT = 2.32955e-07
+Time = 1.86789628903e-06
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00884097, Final residual = 5.92378e-06, No Iterations 4
+time step continuity errors : sum local = 1.36404e-11, global = -4.28273e-13, cumulative = 4.90456e-12
+GAMG:  Solving for p, Initial residual = 0.00675987, Final residual = 4.32601e-07, No Iterations 6
+time step continuity errors : sum local = 9.61833e-13, global = -2.20954e-15, cumulative = 4.90235e-12
+GAMG:  Solving for C, Initial residual = 0.0344864, Final residual = 1.08572e-17, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.18932e-09, Final residual = 1.65012e-25, No Iterations 1
+C in [0, 0.00977427]
+M in [0, 0.8]
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+deltaT = 2.79546e-07
+Time = 2.14744265155e-06
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00528453, Final residual = 4.1173e-06, No Iterations 4
+time step continuity errors : sum local = 1.26095e-11, global = -3.79506e-13, cumulative = 4.52284e-12
+GAMG:  Solving for p, Initial residual = 0.00649991, Final residual = 4.89306e-07, No Iterations 7
+time step continuity errors : sum local = 1.43837e-12, global = 4.27627e-15, cumulative = 4.52712e-12
+GAMG:  Solving for C, Initial residual = 0.0361367, Final residual = 6.69339e-18, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.42718e-09, Final residual = 2.79271e-25, No Iterations 1
+C in [0, 0.0112304]
+M in [0, 0.8]
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+deltaT = 3.35456e-07
+Time = 2.48289828658e-06
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00488946, Final residual = 3.36035e-06, No Iterations 4
+time step continuity errors : sum local = 1.34976e-11, global = -1.3037e-13, cumulative = 4.39675e-12
+GAMG:  Solving for p, Initial residual = 0.0063264, Final residual = 1.80955e-07, No Iterations 7
+time step continuity errors : sum local = 6.93967e-13, global = 3.15516e-14, cumulative = 4.4283e-12
+GAMG:  Solving for C, Initial residual = 0.0376325, Final residual = 7.63138e-19, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.71262e-09, Final residual = 1.42949e-25, No Iterations 1
+C in [0, 0.0129747]
+M in [0, 0.8]
+ExecutionTime = 0.5 s  ClockTime = 1 s
+
+deltaT = 4.02547e-07
+Time = 2.88544504861e-06
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00574074, Final residual = 3.86111e-06, No Iterations 4
+time step continuity errors : sum local = 2.00668e-11, global = 5.97589e-15, cumulative = 4.43427e-12
+GAMG:  Solving for p, Initial residual = 0.00622574, Final residual = 7.88929e-07, No Iterations 6
+time step continuity errors : sum local = 3.89838e-12, global = 3.02381e-14, cumulative = 4.46451e-12
+GAMG:  Solving for C, Initial residual = 0.0389704, Final residual = 3.97494e-19, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 2.05514e-09, Final residual = 4.08966e-25, No Iterations 1
+C in [0, 0.0150634]
+M in [0, 0.8]
+ExecutionTime = 0.55 s  ClockTime = 1 s
+
+deltaT = 4.83056e-07
+Time = 3.36850116305e-06
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00640076, Final residual = 4.01532e-06, No Iterations 4
+time step continuity errors : sum local = 2.66737e-11, global = -6.38257e-14, cumulative = 4.40069e-12
+GAMG:  Solving for p, Initial residual = 0.00610982, Final residual = 6.93548e-07, No Iterations 6
+time step continuity errors : sum local = 4.36791e-12, global = 4.84409e-14, cumulative = 4.44913e-12
+GAMG:  Solving for C, Initial residual = 0.0401521, Final residual = 6.05606e-18, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 2.46617e-09, Final residual = 4.25324e-25, No Iterations 1
+C in [0, 0.0175636]
+M in [0, 0.8]
+ExecutionTime = 0.58 s  ClockTime = 1 s
+
+deltaT = 5.79667e-07
+Time = 3.94816850038e-06
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00677169, Final residual = 4.68246e-06, No Iterations 4
+time step continuity errors : sum local = 3.93377e-11, global = -3.79491e-13, cumulative = 4.06964e-12
+GAMG:  Solving for p, Initial residual = 0.00599781, Final residual = 6.64355e-07, No Iterations 6
+time step continuity errors : sum local = 5.28398e-12, global = 7.28444e-14, cumulative = 4.14248e-12
+GAMG:  Solving for C, Initial residual = 0.0411826, Final residual = 5.60179e-18, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 2.9594e-09, Final residual = 2.01211e-25, No Iterations 1
+C in [0, 0.0205546]
+M in [0, 0.8]
+ExecutionTime = 0.63 s  ClockTime = 1 s
+
+deltaT = 6.95601e-07
+Time = 4.64376930517e-06
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.006826, Final residual = 5.83644e-06, No Iterations 4
+time step continuity errors : sum local = 6.14765e-11, global = -8.37796e-13, cumulative = 3.30469e-12
+GAMG:  Solving for p, Initial residual = 0.00580963, Final residual = 5.78973e-07, No Iterations 6
+time step continuity errors : sum local = 5.77493e-12, global = 5.32896e-14, cumulative = 3.35797e-12
+GAMG:  Solving for C, Initial residual = 0.0420696, Final residual = 2.22595e-19, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 3.55128e-09, Final residual = 6.57617e-25, No Iterations 1
+C in [0, 0.0241309]
+M in [0, 0.8]
+ExecutionTime = 0.67 s  ClockTime = 1 s
+
+deltaT = 8.34721e-07
+Time = 5.47849027092e-06
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00658681, Final residual = 2.12542e-06, No Iterations 5
+time step continuity errors : sum local = 2.79005e-11, global = 1.0536e-12, cumulative = 4.41158e-12
+GAMG:  Solving for p, Initial residual = 0.00553012, Final residual = 4.48158e-07, No Iterations 6
+time step continuity errors : sum local = 5.57879e-12, global = -8.97212e-15, cumulative = 4.40261e-12
+GAMG:  Solving for C, Initial residual = 0.0428222, Final residual = 1.7543e-18, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 4.26154e-09, Final residual = 6.24245e-25, No Iterations 1
+C in [0, 0.0284036]
+M in [0, 0.8]
+ExecutionTime = 0.71 s  ClockTime = 1 s
+
+deltaT = 1.00167e-06
+Time = 6.48015542983e-06
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.0061865, Final residual = 2.22936e-06, No Iterations 5
+time step continuity errors : sum local = 3.62801e-11, global = 1.42861e-12, cumulative = 5.83122e-12
+GAMG:  Solving for p, Initial residual = 0.00512298, Final residual = 9.7779e-07, No Iterations 5
+time step continuity errors : sum local = 1.51176e-11, global = 5.27017e-13, cumulative = 6.35824e-12
+GAMG:  Solving for C, Initial residual = 0.0434502, Final residual = 6.43207e-18, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 5.11385e-09, Final residual = 8.64992e-25, No Iterations 1
+C in [0, 0.0335041]
+M in [0, 0.8]
+ExecutionTime = 0.75 s  ClockTime = 1 s
+
+deltaT = 1.202e-06
+Time = 7.68215362051e-06
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00569449, Final residual = 2.2175e-06, No Iterations 5
+time step continuity errors : sum local = 4.44924e-11, global = 1.77781e-12, cumulative = 8.13605e-12
+GAMG:  Solving for p, Initial residual = 0.00464818, Final residual = 9.1e-07, No Iterations 5
+time step continuity errors : sum local = 1.73891e-11, global = 7.45159e-13, cumulative = 8.88121e-12
+GAMG:  Solving for C, Initial residual = 0.043961, Final residual = 3.61657e-18, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 6.13661e-09, Final residual = 1.00068e-24, No Iterations 1
+C in [0, 0.0395863]
+M in [0, 0.8]
+ExecutionTime = 0.81 s  ClockTime = 1 s
+
+deltaT = 1.4424e-06
+Time = 9.12455144933e-06
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.0051461, Final residual = 2.13179e-06, No Iterations 5
+time step continuity errors : sum local = 5.24735e-11, global = 2.08114e-12, cumulative = 1.09623e-11
+GAMG:  Solving for p, Initial residual = 0.00409811, Final residual = 9.03184e-07, No Iterations 5
+time step continuity errors : sum local = 2.12318e-11, global = 9.63916e-13, cumulative = 1.19263e-11
+GAMG:  Solving for C, Initial residual = 0.0443633, Final residual = 2.84517e-20, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 7.36394e-09, Final residual = 9.68791e-25, No Iterations 1
+C in [0, 0.04683]
+M in [0, 0.8]
+ExecutionTime = 0.87 s  ClockTime = 1 s
+
+deltaT = 1.73088e-06
+Time = 1.08554288439e-05
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00458801, Final residual = 1.98617e-06, No Iterations 5
+time step continuity errors : sum local = 5.96953e-11, global = 2.33502e-12, cumulative = 1.42613e-11
+GAMG:  Solving for p, Initial residual = 0.00351318, Final residual = 9.031e-07, No Iterations 5
+time step continuity errors : sum local = 2.59998e-11, global = 1.17387e-12, cumulative = 1.54351e-11
+GAMG:  Solving for C, Initial residual = 0.0446636, Final residual = 3.82306e-20, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 8.83672e-09, Final residual = 1.58751e-24, No Iterations 1
+C in [0, 0.0554441]
+M in [0, 0.8]
+ExecutionTime = 0.91 s  ClockTime = 1 s
+
+deltaT = 2.07705e-06
+Time = 1.29324817172e-05
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00405315, Final residual = 1.81087e-06, No Iterations 5
+time step continuity errors : sum local = 6.61678e-11, global = 2.54439e-12, cumulative = 1.79795e-11
+GAMG:  Solving for p, Initial residual = 0.00295583, Final residual = 8.83535e-07, No Iterations 5
+time step continuity errors : sum local = 3.10209e-11, global = 1.37047e-12, cumulative = 1.935e-11
+GAMG:  Solving for C, Initial residual = 0.0448664, Final residual = 7.27604e-18, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.06041e-08, Final residual = 2.16879e-24, No Iterations 1
+C in [0, 0.0656692]
+M in [0, 0.8]
+ExecutionTime = 0.96 s  ClockTime = 1 s
+
+deltaT = 2.49246e-06
+Time = 1.54249451651e-05
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00356192, Final residual = 1.62757e-06, No Iterations 5
+time step continuity errors : sum local = 7.20195e-11, global = 2.71942e-12, cumulative = 2.20694e-11
+GAMG:  Solving for p, Initial residual = 0.00248008, Final residual = 8.44806e-07, No Iterations 5
+time step continuity errors : sum local = 3.60334e-11, global = 1.55228e-12, cumulative = 2.36217e-11
+GAMG:  Solving for C, Initial residual = 0.0449763, Final residual = 9.26396e-18, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.27249e-08, Final residual = 6.89323e-25, No Iterations 1
+C in [0, 0.0777805]
+M in [0, 0.8]
+ExecutionTime = 1.01 s  ClockTime = 1 s
+
+deltaT = 2.99096e-06
+Time = 1.84159013035e-05
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00311897, Final residual = 1.44985e-06, No Iterations 5
+time step continuity errors : sum local = 7.74257e-11, global = 2.86894e-12, cumulative = 2.64907e-11
+GAMG:  Solving for p, Initial residual = 0.00209738, Final residual = 7.94794e-07, No Iterations 5
+time step continuity errors : sum local = 4.10371e-11, global = 1.7215e-12, cumulative = 2.82122e-11
+GAMG:  Solving for C, Initial residual = 0.0449954, Final residual = 2.44622e-18, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.52698e-08, Final residual = 1.32519e-24, No Iterations 1
+C in [0, 0.0920884]
+M in [0, 0.8]
+ExecutionTime = 1.06 s  ClockTime = 1 s
+
+deltaT = 3.58915e-06
+Time = 2.20050486689e-05
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00272972, Final residual = 1.28418e-06, No Iterations 5
+time step continuity errors : sum local = 8.25091e-11, global = 2.99944e-12, cumulative = 3.12116e-11
+GAMG:  Solving for p, Initial residual = 0.0018853, Final residual = 7.40539e-07, No Iterations 5
+time step continuity errors : sum local = 4.61339e-11, global = 1.88359e-12, cumulative = 3.30952e-11
+GAMG:  Solving for C, Initial residual = 0.0449235, Final residual = 6.3738e-18, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.83238e-08, Final residual = 2.50182e-24, No Iterations 1
+C in [0, 0.108939]
+M in [0, 0.8]
+ExecutionTime = 1.13 s  ClockTime = 1 s
+
+deltaT = 4.30698e-06
+Time = 2.63120255091e-05
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00239404, Final residual = 1.13378e-06, No Iterations 5
+time step continuity errors : sum local = 8.73976e-11, global = 3.11869e-12, cumulative = 3.62139e-11
+GAMG:  Solving for p, Initial residual = 0.00174816, Final residual = 6.86491e-07, No Iterations 5
+time step continuity errors : sum local = 5.14443e-11, global = 2.04566e-12, cumulative = 3.82595e-11
+GAMG:  Solving for C, Initial residual = 0.0447584, Final residual = 9.67437e-18, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 2.19885e-08, Final residual = 1.7138e-24, No Iterations 1
+C in [0, 0.128709]
+M in [0, 0.8]
+ExecutionTime = 1.19 s  ClockTime = 1 s
+
+deltaT = 5.16837e-06
+Time = 3.14803977162e-05
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00211217, Final residual = 9.99999e-07, No Iterations 5
+time step continuity errors : sum local = 9.22479e-11, global = 3.23661e-12, cumulative = 4.14961e-11
+GAMG:  Solving for p, Initial residual = 0.00162424, Final residual = 6.35089e-07, No Iterations 5
+time step continuity errors : sum local = 5.70884e-11, global = 2.21463e-12, cumulative = 4.37108e-11
+GAMG:  Solving for C, Initial residual = 0.0444954, Final residual = 1.41579e-17, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 2.63862e-08, Final residual = 2.46495e-24, No Iterations 1
+C in [0, 0.151802]
+M in [0, 0.8]
+ExecutionTime = 1.22 s  ClockTime = 1 s
+
+deltaT = 6.20205e-06
+Time = 3.76824443629e-05
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.0018841, Final residual = 8.8311e-07, No Iterations 5
+time step continuity errors : sum local = 9.72626e-11, global = 3.36328e-12, cumulative = 4.7074e-11
+GAMG:  Solving for p, Initial residual = 0.00150793, Final residual = 5.87466e-07, No Iterations 5
+time step continuity errors : sum local = 6.31824e-11, global = 2.39631e-12, cumulative = 4.94704e-11
+GAMG:  Solving for C, Initial residual = 0.0441276, Final residual = 2.65823e-17, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 3.16634e-08, Final residual = 2.6604e-24, No Iterations 1
+C in [0, 0.178632]
+M in [0, 0.8]
+ExecutionTime = 1.27 s  ClockTime = 1 s
+
+deltaT = 7.44246e-06
+Time = 4.51249003312e-05
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00169501, Final residual = 7.82428e-07, No Iterations 5
+time step continuity errors : sum local = 1.02673e-10, global = 3.50736e-12, cumulative = 5.29777e-11
+GAMG:  Solving for p, Initial residual = 0.00140015, Final residual = 5.44004e-07, No Iterations 5
+time step continuity errors : sum local = 6.98431e-11, global = 2.59542e-12, cumulative = 5.55731e-11
+GAMG:  Solving for C, Initial residual = 0.0436459, Final residual = 4.99554e-17, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 3.79961e-08, Final residual = 6.51098e-24, No Iterations 1
+C in [0, 0.209602]
+M in [0, 0.8]
+ExecutionTime = 1.32 s  ClockTime = 1 s
+
+deltaT = 8.93095e-06
+Time = 5.40558474969e-05
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00153082, Final residual = 6.96563e-07, No Iterations 5
+time step continuity errors : sum local = 1.08707e-10, global = 3.67591e-12, cumulative = 5.9249e-11
+GAMG:  Solving for p, Initial residual = 0.00130079, Final residual = 5.04681e-07, No Iterations 5
+time step continuity errors : sum local = 7.71895e-11, global = 2.81614e-12, cumulative = 6.20652e-11
+GAMG:  Solving for C, Initial residual = 0.0430391, Final residual = 9.38274e-17, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 4.55952e-08, Final residual = 6.14972e-24, No Iterations 1
+C in [0, 0.245078]
+M in [0, 0.8]
+ExecutionTime = 1.36 s  ClockTime = 1 s
+
+deltaT = 1.07171e-05
+Time = 6.47729840957e-05
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00138686, Final residual = 6.23543e-07, No Iterations 5
+time step continuity errors : sum local = 1.15547e-10, global = 3.87451e-12, cumulative = 6.59397e-11
+GAMG:  Solving for p, Initial residual = 0.00120996, Final residual = 4.6925e-07, No Iterations 5
+time step continuity errors : sum local = 8.53486e-11, global = 3.06249e-12, cumulative = 6.90022e-11
+GAMG:  Solving for C, Initial residual = 0.0422938, Final residual = 1.73721e-16, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 5.47142e-08, Final residual = 1.41544e-23, No Iterations 1
+C in [0, 0.285341]
+M in [0, 0.8]
+ExecutionTime = 1.41 s  ClockTime = 2 s
+
+deltaT = 1.28606e-05
+Time = 7.76335479989e-05
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00126301, Final residual = 5.61569e-07, No Iterations 5
+time step continuity errors : sum local = 1.23399e-10, global = 4.1084e-12, cumulative = 7.31106e-11
+GAMG:  Solving for p, Initial residual = 0.00112742, Final residual = 4.37378e-07, No Iterations 5
+time step continuity errors : sum local = 9.44603e-11, global = 3.3387e-12, cumulative = 7.64493e-11
+GAMG:  Solving for C, Initial residual = 0.0413951, Final residual = 3.11802e-16, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 6.56569e-08, Final residual = 1.68039e-23, No Iterations 1
+C in [0, 0.330536]
+M in [0, 0.8]
+ExecutionTime = 1.45 s  ClockTime = 2 s
+
+deltaT = 1.54327e-05
+Time = 9.30662246938e-05
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00115648, Final residual = 5.08888e-07, No Iterations 5
+time step continuity errors : sum local = 1.32457e-10, global = 4.38241e-12, cumulative = 8.08317e-11
+GAMG:  Solving for p, Initial residual = 0.00105277, Final residual = 4.08697e-07, No Iterations 5
+time step continuity errors : sum local = 1.04679e-10, global = 3.64937e-12, cumulative = 8.44811e-11
+GAMG:  Solving for C, Initial residual = 0.0403273, Final residual = 5.57595e-16, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 7.8788e-08, Final residual = 3.02252e-23, No Iterations 1
+C in [0, 0.380599]
+M in [0, 0.799999]
+ExecutionTime = 1.48 s  ClockTime = 2 s
+
+deltaT = 1.85192e-05
+Time = 0.000111585436728
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00106338, Final residual = 4.63973e-07, No Iterations 5
+time step continuity errors : sum local = 1.42927e-10, global = 4.70156e-12, cumulative = 8.91826e-11
+GAMG:  Solving for p, Initial residual = 0.000985243, Final residual = 3.82849e-07, No Iterations 5
+time step continuity errors : sum local = 1.16178e-10, global = 3.99965e-12, cumulative = 9.31823e-11
+GAMG:  Solving for C, Initial residual = 0.0390744, Final residual = 9.53526e-16, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 9.45454e-08, Final residual = 4.63569e-23, No Iterations 1
+C in [0, 0.435187]
+M in [0, 0.799999]
+ExecutionTime = 1.52 s  ClockTime = 2 s
+
+deltaT = 2.22231e-05
+Time = 0.000133808491214
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000985584, Final residual = 4.25468e-07, No Iterations 5
+time step continuity errors : sum local = 1.55016e-10, global = 5.07248e-12, cumulative = 9.82548e-11
+GAMG:  Solving for p, Initial residual = 0.000924455, Final residual = 3.59506e-07, No Iterations 5
+time step continuity errors : sum local = 1.29156e-10, global = 4.39539e-12, cumulative = 1.0265e-10
+GAMG:  Solving for C, Initial residual = 0.0376224, Final residual = 1.56025e-15, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.13454e-07, Final residual = 7.83939e-23, No Iterations 1
+C in [2.07787e-311, 0.493595]
+M in [0, 0.799999]
+ExecutionTime = 1.55 s  ClockTime = 2 s
+
+deltaT = 2.49812e-05
+Time = 0.000158789694878
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000907107, Final residual = 3.86629e-07, No Iterations 5
+time step continuity errors : sum local = 1.5546e-10, global = 5.09188e-12, cumulative = 1.07742e-10
+GAMG:  Solving for p, Initial residual = 0.000868266, Final residual = 9.95595e-07, No Iterations 4
+time step continuity errors : sum local = 3.95104e-10, global = -8.40408e-12, cumulative = 9.93379e-11
+GAMG:  Solving for C, Initial residual = 0.0338129, Final residual = 1.85415e-15, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.27535e-07, Final residual = 1.08082e-22, No Iterations 1
+C in [4.88976e-305, 0.551076]
+M in [0, 0.799999]
+ExecutionTime = 1.69 s  ClockTime = 2 s
+
+deltaT = 2.71256e-05
+Time = 0.000185915324004
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000845746, Final residual = 3.44159e-07, No Iterations 5
+time step continuity errors : sum local = 1.47291e-10, global = 4.74759e-12, cumulative = 1.04086e-10
+GAMG:  Solving for p, Initial residual = 0.000818609, Final residual = 9.54792e-07, No Iterations 4
+time step continuity errors : sum local = 4.03625e-10, global = -8.46992e-12, cumulative = 9.56156e-11
+GAMG:  Solving for C, Initial residual = 0.0295485, Final residual = 1.70797e-15, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.38482e-07, Final residual = 1.42379e-22, No Iterations 1
+C in [9.27527e-301, 0.604959]
+M in [0, 0.799999]
+ExecutionTime = 1.76 s  ClockTime = 2 s
+
+deltaT = 2.92857e-05
+Time = 0.000215201054233
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00079585, Final residual = 9.62588e-07, No Iterations 4
+time step continuity errors : sum local = 4.36202e-10, global = -7.65417e-12, cumulative = 8.79614e-11
+GAMG:  Solving for p, Initial residual = 0.000772639, Final residual = 8.71198e-07, No Iterations 4
+time step continuity errors : sum local = 3.90248e-10, global = -7.89934e-12, cumulative = 8.00621e-11
+GAMG:  Solving for C, Initial residual = 0.0259234, Final residual = 1.47906e-15, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.49508e-07, Final residual = 1.68072e-22, No Iterations 1
+C in [5.44461e-297, 0.654571]
+M in [0, 0.799999]
+ExecutionTime = 1.83 s  ClockTime = 2 s
+
+deltaT = 3.14605e-05
+Time = 0.000246661566065
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000750877, Final residual = 9.16437e-07, No Iterations 4
+time step continuity errors : sum local = 4.37874e-10, global = -7.84024e-12, cumulative = 7.22219e-11
+GAMG:  Solving for p, Initial residual = 0.000731019, Final residual = 8.22236e-07, No Iterations 4
+time step continuity errors : sum local = 3.88607e-10, global = -7.7742e-12, cumulative = 6.44477e-11
+GAMG:  Solving for C, Initial residual = 0.0228187, Final residual = 1.43464e-15, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.6061e-07, Final residual = 2.00046e-22, No Iterations 1
+C in [1.79906e-293, 0.69948]
+M in [0, 0.799999]
+ExecutionTime = 2.11 s  ClockTime = 2 s
+
+deltaT = 3.38455e-05
+Time = 0.000280507088933
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.0007114, Final residual = 8.62123e-07, No Iterations 4
+time step continuity errors : sum local = 4.35394e-10, global = -7.77577e-12, cumulative = 5.66719e-11
+GAMG:  Solving for p, Initial residual = 0.000693126, Final residual = 7.78321e-07, No Iterations 4
+time step continuity errors : sum local = 3.89038e-10, global = -7.71205e-12, cumulative = 4.89598e-11
+GAMG:  Solving for C, Initial residual = 0.0202575, Final residual = 2.27118e-15, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.72785e-07, Final residual = 2.7894e-22, No Iterations 1
+C in [6.23519e-290, 0.739685]
+M in [0, 0.799998]
+ExecutionTime = 2.93 s  ClockTime = 3 s
+
+deltaT = 3.64716e-05
+Time = 0.000316978721968
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00067553, Final residual = 8.13332e-07, No Iterations 4
+time step continuity errors : sum local = 4.35286e-10, global = -7.75047e-12, cumulative = 4.12094e-11
+GAMG:  Solving for p, Initial residual = 0.0006585, Final residual = 7.38337e-07, No Iterations 4
+time step continuity errors : sum local = 3.91301e-10, global = -7.69373e-12, cumulative = 3.35156e-11
+GAMG:  Solving for C, Initial residual = 0.0181135, Final residual = 3.68483e-15, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.8619e-07, Final residual = 3.24383e-22, No Iterations 1
+C in [2.60773e-286, 0.775258]
+M in [0, 0.799998]
+ExecutionTime = 3.48 s  ClockTime = 3 s
+
+deltaT = 3.93954e-05
+Time = 0.000356374153527
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000642748, Final residual = 7.69388e-07, No Iterations 4
+time step continuity errors : sum local = 4.37786e-10, global = -7.76952e-12, cumulative = 2.57461e-11
+GAMG:  Solving for p, Initial residual = 0.00062678, Final residual = 7.0191e-07, No Iterations 4
+time step continuity errors : sum local = 3.95691e-10, global = -7.72038e-12, cumulative = 1.80257e-11
+GAMG:  Solving for C, Initial residual = 0.01631, Final residual = 5.51841e-15, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 2.01115e-07, Final residual = 3.99106e-22, No Iterations 1
+C in [1.41795e-282, 0.80635]
+M in [0, 0.799998]
+ExecutionTime = 3.58 s  ClockTime = 4 s
+
+deltaT = 4.26727e-05
+Time = 0.000399046852608
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000612622, Final residual = 7.29568e-07, No Iterations 4
+time step continuity errors : sum local = 4.42946e-10, global = -7.83527e-12, cumulative = 1.01905e-11
+GAMG:  Solving for p, Initial residual = 0.000597588, Final residual = 6.68624e-07, No Iterations 4
+time step continuity errors : sum local = 4.02361e-10, global = -7.79291e-12, cumulative = 2.39756e-12
+GAMG:  Solving for C, Initial residual = 0.0147858, Final residual = 7.93196e-15, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 2.17844e-07, Final residual = 5.56636e-22, No Iterations 1
+C in [1.05741e-278, 0.833169]
+M in [0, 0.799998]
+ExecutionTime = 4.54 s  ClockTime = 4 s
+
+deltaT = 4.63774e-05
+Time = 0.000445424220071
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000584851, Final residual = 6.93342e-07, No Iterations 4
+time step continuity errors : sum local = 4.50992e-10, global = -7.94949e-12, cumulative = -5.55193e-12
+GAMG:  Solving for p, Initial residual = 0.000570668, Final residual = 6.38107e-07, No Iterations 4
+time step continuity errors : sum local = 4.11566e-10, global = -7.91481e-12, cumulative = -1.34667e-11
+GAMG:  Solving for C, Initial residual = 0.0134982, Final residual = 1.11483e-14, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 2.36754e-07, Final residual = 6.70997e-22, No Iterations 1
+C in [1.1495e-274, 0.855979]
+M in [0, 0.799997]
+ExecutionTime = 4.72 s  ClockTime = 5 s
+
+deltaT = 5.06115e-05
+Time = 0.000496035759441
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000559209, Final residual = 6.60269e-07, No Iterations 4
+time step continuity errors : sum local = 4.62338e-10, global = -8.12002e-12, cumulative = -2.15868e-11
+GAMG:  Solving for p, Initial residual = 0.000545772, Final residual = 6.10024e-07, No Iterations 4
+time step continuity errors : sum local = 4.23713e-10, global = -8.09296e-12, cumulative = -2.96797e-11
+GAMG:  Solving for C, Initial residual = 0.0124186, Final residual = 1.55516e-14, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 2.58367e-07, Final residual = 9.00745e-22, No Iterations 1
+C in [1.98378e-270, 0.875092]
+M in [0, 0.799997]
+ExecutionTime = 5.39 s  ClockTime = 5 s
+
+deltaT = 5.5512e-05
+Time = 0.000551547806628
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000535446, Final residual = 6.29963e-07, No Iterations 4
+time step continuity errors : sum local = 4.77572e-10, global = -8.35594e-12, cumulative = -3.80357e-11
+GAMG:  Solving for p, Initial residual = 0.000522696, Final residual = 5.84101e-07, No Iterations 4
+time step continuity errors : sum local = 4.39387e-10, global = -8.33726e-12, cumulative = -4.63729e-11
+GAMG:  Solving for C, Initial residual = 0.0115269, Final residual = 2.18141e-14, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 2.8338e-07, Final residual = 1.23083e-21, No Iterations 1
+C in [6.03877e-266, 0.890861]
+M in [0, 0.799997]
+ExecutionTime = 5.72 s  ClockTime = 6 s
+
+deltaT = 6.12651e-05
+Time = 0.000612812903303
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000513379, Final residual = 6.02093e-07, No Iterations 4
+time step continuity errors : sum local = 4.97525e-10, global = -8.6716e-12, cumulative = -5.50445e-11
+GAMG:  Solving for p, Initial residual = 0.000501261, Final residual = 5.60108e-07, No Iterations 4
+time step continuity errors : sum local = 4.59407e-10, global = -8.66172e-12, cumulative = -6.37062e-11
+GAMG:  Solving for C, Initial residual = 0.0108095, Final residual = 3.12415e-14, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 3.12745e-07, Final residual = 1.59659e-21, No Iterations 1
+C in [3.68418e-261, 0.903667]
+M in [0, 0.799996]
+ExecutionTime = 5.75 s  ClockTime = 6 s
+
+deltaT = 6.81266e-05
+Time = 0.000680939529891
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000492884, Final residual = 5.7637e-07, No Iterations 4
+time step continuity errors : sum local = 5.23354e-10, global = -9.08779e-12, cumulative = -7.2794e-11
+GAMG:  Solving for p, Initial residual = 0.000481294, Final residual = 5.37834e-07, No Iterations 4
+time step continuity errors : sum local = 4.84893e-10, global = -9.08586e-12, cumulative = -8.18799e-11
+GAMG:  Solving for C, Initial residual = 0.0102587, Final residual = 4.62046e-14, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 3.47768e-07, Final residual = 2.21564e-21, No Iterations 1
+C in [5.24735e-256, 0.913908]
+M in [0, 0.799996]
+ExecutionTime = 5.79 s  ClockTime = 6 s
+
+deltaT = 7.60699e-05
+Time = 0.000757009438976
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000473504, Final residual = 5.52182e-07, No Iterations 4
+time step continuity errors : sum local = 5.53466e-10, global = -9.58582e-12, cumulative = -9.14657e-11
+GAMG:  Solving for p, Initial residual = 0.000462646, Final residual = 5.17224e-07, No Iterations 4
+time step continuity errors : sum local = 5.14887e-10, global = -9.58281e-12, cumulative = -1.01049e-10
+GAMG:  Solving for C, Initial residual = 0.00982518, Final residual = 6.96283e-14, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 3.88311e-07, Final residual = 3.19665e-21, No Iterations 1
+C in [1.29088e-250, 0.921956]
+M in [0, 0.799996]
+ExecutionTime = 5.88 s  ClockTime = 6 s
+
+deltaT = 8.47335e-05
+Time = 0.00084174298846
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000455055, Final residual = 5.29216e-07, No Iterations 4
+time step continuity errors : sum local = 5.84266e-10, global = -1.01098e-11, cumulative = -1.11158e-10
+GAMG:  Solving for p, Initial residual = 0.000445207, Final residual = 4.98173e-07, No Iterations 4
+time step continuity errors : sum local = 5.4638e-10, global = -1.00895e-11, cumulative = -1.21248e-10
+GAMG:  Solving for C, Initial residual = 0.00944637, Final residual = 1.04167e-13, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 4.32529e-07, Final residual = 4.28264e-21, No Iterations 1
+C in [2.74794e-245, 0.92817]
+M in [0, 0.799995]
+ExecutionTime = 6.26 s  ClockTime = 6 s
+
+deltaT = 9.45922e-05
+Time = 0.000936335236609
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000438058, Final residual = 5.08184e-07, No Iterations 4
+time step continuity errors : sum local = 6.19522e-10, global = -1.06954e-11, cumulative = -1.31943e-10
+GAMG:  Solving for p, Initial residual = 0.000428856, Final residual = 4.80267e-07, No Iterations 4
+time step continuity errors : sum local = 5.81783e-10, global = -1.06648e-11, cumulative = -1.42608e-10
+GAMG:  Solving for C, Initial residual = 0.00916974, Final residual = 1.56829e-13, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 4.82845e-07, Final residual = 5.90845e-21, No Iterations 1
+C in [6.98225e-240, 0.932966]
+M in [0, 0.799995]
+ExecutionTime = 6.29 s  ClockTime = 6 s
+
+deltaT = 0.000105374
+Time = 0.00104170880602
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000422015, Final residual = 4.88413e-07, No Iterations 4
+time step continuity errors : sum local = 6.56235e-10, global = -1.13108e-11, cumulative = -1.53919e-10
+GAMG:  Solving for p, Initial residual = 0.000413495, Final residual = 4.63514e-07, No Iterations 4
+time step continuity errors : sum local = 6.18982e-10, global = -1.12616e-11, cumulative = -1.6518e-10
+GAMG:  Solving for C, Initial residual = 0.00895326, Final residual = 2.31639e-13, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 5.37868e-07, Final residual = 8.28318e-21, No Iterations 1
+C in [1.52022e-234, 0.936718]
+M in [0, 0.799994]
+ExecutionTime = 6.32 s  ClockTime = 6 s
+
+deltaT = 0.000117633
+Time = 0.00115934204542
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000407157, Final residual = 4.70195e-07, No Iterations 4
+time step continuity errors : sum local = 6.9796e-10, global = -1.19977e-11, cumulative = -1.77178e-10
+GAMG:  Solving for p, Initial residual = 0.000399062, Final residual = 4.47705e-07, No Iterations 4
+time step continuity errors : sum local = 6.60664e-10, global = -1.19362e-11, cumulative = -1.89114e-10
+GAMG:  Solving for C, Initial residual = 0.00882941, Final residual = 3.408e-13, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 6.00434e-07, Final residual = 1.15041e-20, No Iterations 1
+C in [3.92336e-229, 0.939776]
+M in [0, 0.799993]
+ExecutionTime = 6.35 s  ClockTime = 6 s
+
+deltaT = 0.000131822
+Time = 0.00129116404058
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000393258, Final residual = 4.53261e-07, No Iterations 4
+time step continuity errors : sum local = 7.46394e-10, global = -1.279e-11, cumulative = -2.01904e-10
+GAMG:  Solving for p, Initial residual = 0.000385475, Final residual = 4.32776e-07, No Iterations 4
+time step continuity errors : sum local = 7.08609e-10, global = -1.27189e-11, cumulative = -2.14623e-10
+GAMG:  Solving for C, Initial residual = 0.0087983, Final residual = 5.03627e-13, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 6.72841e-07, Final residual = 1.60683e-20, No Iterations 1
+C in [1.52098e-223, 0.942419]
+M in [0, 0.799993]
+ExecutionTime = 6.39 s  ClockTime = 6 s
+
+deltaT = 0.000146958
+Time = 0.0014381219159
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000379903, Final residual = 4.37038e-07, No Iterations 4
+time step continuity errors : sum local = 7.9439e-10, global = -1.35891e-11, cumulative = -2.28212e-10
+GAMG:  Solving for p, Initial residual = 0.000372675, Final residual = 4.1882e-07, No Iterations 4
+time step continuity errors : sum local = 7.57092e-10, global = -1.34905e-11, cumulative = -2.41703e-10
+GAMG:  Solving for C, Initial residual = 0.00877258, Final residual = 7.22955e-13, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 7.50077e-07, Final residual = 2.22921e-20, No Iterations 1
+C in [3.83683e-218, 0.944826]
+M in [0, 0.799992]
+ExecutionTime = 6.42 s  ClockTime = 6 s
+
+deltaT = 0.000164947
+Time = 0.00160306904147
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.0003676, Final residual = 4.2223e-07, No Iterations 4
+time step continuity errors : sum local = 8.53159e-10, global = -1.45399e-11, cumulative = -2.56243e-10
+GAMG:  Solving for p, Initial residual = 0.00036058, Final residual = 4.05499e-07, No Iterations 4
+time step continuity errors : sum local = 8.14995e-10, global = -1.44324e-11, cumulative = -2.70675e-10
+GAMG:  Solving for C, Initial residual = 0.00883873, Final residual = 1.06038e-12, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 8.4187e-07, Final residual = 3.13867e-20, No Iterations 1
+C in [1.66756e-212, 0.947137]
+M in [0, 0.799991]
+ExecutionTime = 6.44 s  ClockTime = 6 s
+
+deltaT = 0.000185007
+Time = 0.00178807574216
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000355811, Final residual = 4.08096e-07, No Iterations 4
+time step continuity errors : sum local = 9.16212e-10, global = -1.55711e-11, cumulative = -2.86246e-10
+GAMG:  Solving for p, Initial residual = 0.000349148, Final residual = 3.92952e-07, No Iterations 4
+time step continuity errors : sum local = 8.77672e-10, global = -1.54422e-11, cumulative = -3.01688e-10
+GAMG:  Solving for C, Initial residual = 0.0089173, Final residual = 1.54714e-12, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 9.44221e-07, Final residual = 4.43761e-20, No Iterations 1
+C in [7.54358e-207, 0.949413]
+M in [0, 0.79999]
+ExecutionTime = 6.47 s  ClockTime = 6 s
+
+deltaT = 0.000207771
+Time = 0.00199584627219
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000344671, Final residual = 3.94813e-07, No Iterations 4
+time step continuity errors : sum local = 9.86343e-10, global = -1.67118e-11, cumulative = -3.184e-10
+GAMG:  Solving for p, Initial residual = 0.000338338, Final residual = 3.81064e-07, No Iterations 4
+time step continuity errors : sum local = 9.47248e-10, global = -1.65609e-11, cumulative = -3.34961e-10
+GAMG:  Solving for C, Initial residual = 0.0090126, Final residual = 2.2707e-12, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.06036e-06, Final residual = 6.28897e-20, No Iterations 1
+C in [3.96376e-201, 0.951676]
+M in [0, 0.799989]
+ExecutionTime = 6.51 s  ClockTime = 6 s
+
+deltaT = 0.000233422
+Time = 0.00222926782189
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000334099, Final residual = 3.82276e-07, No Iterations 4
+time step continuity errors : sum local = 1.06333e-09, global = -1.79606e-11, cumulative = -3.52922e-10
+GAMG:  Solving for p, Initial residual = 0.000328107, Final residual = 3.69788e-07, No Iterations 4
+time step continuity errors : sum local = 1.02362e-09, global = -1.7785e-11, cumulative = -3.70707e-10
+GAMG:  Solving for C, Initial residual = 0.00910624, Final residual = 3.41068e-12, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.19122e-06, Final residual = 8.88722e-20, No Iterations 1
+C in [2.00721e-195, 0.953924]
+M in [0, 0.799987]
+ExecutionTime = 6.54 s  ClockTime = 6 s
+
+deltaT = 0.000262043
+Time = 0.002491310455
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00032405, Final residual = 3.70413e-07, No Iterations 4
+time step continuity errors : sum local = 1.14654e-09, global = -1.93068e-11, cumulative = -3.90014e-10
+GAMG:  Solving for p, Initial residual = 0.000318413, Final residual = 3.59081e-07, No Iterations 4
+time step continuity errors : sum local = 1.10626e-09, global = -1.91026e-11, cumulative = -4.09116e-10
+GAMG:  Solving for C, Initial residual = 0.00918359, Final residual = 5.20266e-12, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.33722e-06, Final residual = 1.26015e-19, No Iterations 1
+C in [9.15362e-190, 0.956142]
+M in [0, 0.799986]
+ExecutionTime = 6.57 s  ClockTime = 6 s
+
+deltaT = 0.000290014
+Time = 0.00278132397034
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000314324, Final residual = 3.58948e-07, No Iterations 4
+time step continuity errors : sum local = 1.21905e-09, global = -2.04905e-11, cumulative = -4.29607e-10
+GAMG:  Solving for p, Initial residual = 0.000309213, Final residual = 3.48983e-07, No Iterations 4
+time step continuity errors : sum local = 1.17981e-09, global = -2.02344e-11, cumulative = -4.49841e-10
+GAMG:  Solving for C, Initial residual = 0.00913718, Final residual = 7.59387e-12, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.47988e-06, Final residual = 1.71318e-19, No Iterations 1
+C in [1.02574e-184, 0.958283]
+M in [0, 0.799984]
+ExecutionTime = 6.61 s  ClockTime = 6 s
+
+deltaT = 0.000328579
+Time = 0.00310990272454
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000305555, Final residual = 3.48743e-07, No Iterations 4
+time step continuity errors : sum local = 1.33072e-09, global = -2.2243e-11, cumulative = -4.72084e-10
+GAMG:  Solving for p, Initial residual = 0.000300437, Final residual = 3.39116e-07, No Iterations 4
+time step continuity errors : sum local = 1.28827e-09, global = -2.19933e-11, cumulative = -4.94077e-10
+GAMG:  Solving for C, Initial residual = 0.0092711, Final residual = 1.24042e-11, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.67658e-06, Final residual = 2.47541e-19, No Iterations 1
+C in [7.64865e-179, 0.960386]
+M in [0, 0.799982]
+ExecutionTime = 6.64 s  ClockTime = 6 s
+
+deltaT = 0.000374651
+Time = 0.00348455350705
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000297017, Final residual = 3.38809e-07, No Iterations 4
+time step continuity errors : sum local = 1.46213e-09, global = -2.43416e-11, cumulative = -5.18419e-10
+GAMG:  Solving for p, Initial residual = 0.000292084, Final residual = 3.29794e-07, No Iterations 4
+time step continuity errors : sum local = 1.41712e-09, global = -2.4071e-11, cumulative = -5.4249e-10
+GAMG:  Solving for C, Initial residual = 0.00942203, Final residual = 2.14453e-11, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.91154e-06, Final residual = 3.65895e-19, No Iterations 1
+C in [1.46301e-172, 0.96245]
+M in [0, 0.79998]
+ExecutionTime = 6.68 s  ClockTime = 6 s
+
+deltaT = 0.000433385
+Time = 0.00391793829068
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000288904, Final residual = 3.29388e-07, No Iterations 4
+time step continuity errors : sum local = 1.63136e-09, global = -2.70438e-11, cumulative = -5.69534e-10
+GAMG:  Solving for p, Initial residual = 0.000284125, Final residual = 9.82552e-07, No Iterations 3
+time step continuity errors : sum local = 4.84595e-09, global = 4.34978e-11, cumulative = -5.26036e-10
+GAMG:  Solving for C, Initial residual = 0.0096491, Final residual = 4.00861e-11, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 2.21104e-06, Final residual = 5.63899e-19, No Iterations 1
+C in [1.07761e-165, 0.964487]
+M in [0, 0.799978]
+ExecutionTime = 6.71 s  ClockTime = 6 s
+
+deltaT = 0.000507027
+Time = 0.00442496499582
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000281677, Final residual = 3.49381e-07, No Iterations 4
+time step continuity errors : sum local = 2.00887e-09, global = -4.0527e-11, cumulative = -5.66563e-10
+GAMG:  Solving for p, Initial residual = 0.00027694, Final residual = 9.14529e-07, No Iterations 3
+time step continuity errors : sum local = 5.23676e-09, global = 2.57903e-11, cumulative = -5.40772e-10
+GAMG:  Solving for C, Initial residual = 0.00991391, Final residual = 7.94903e-11, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 2.58653e-06, Final residual = 8.99168e-19, No Iterations 1
+C in [2.50105e-158, 0.966506]
+M in [0, 0.799975]
+ExecutionTime = 6.75 s  ClockTime = 6 s
+
+deltaT = 0.000507844
+Time = 0.00493280901966
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000273001, Final residual = 3.37319e-07, No Iterations 4
+time step continuity errors : sum local = 1.92719e-09, global = -3.83374e-11, cumulative = -5.7911e-10
+GAMG:  Solving for p, Initial residual = 0.000269736, Final residual = 8.95837e-07, No Iterations 3
+time step continuity errors : sum local = 5.09772e-09, global = 2.61161e-11, cumulative = -5.52994e-10
+GAMG:  Solving for C, Initial residual = 0.00895804, Final residual = 7.80037e-11, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 2.59043e-06, Final residual = 9.50665e-19, No Iterations 1
+C in [5.42739e-157, 0.968219]
+M in [0, 0.799972]
+ExecutionTime = 6.79 s  ClockTime = 7 s
+
+deltaT = 0.000577917
+Time = 0.00551072552621
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000266644, Final residual = 9.99567e-07, No Iterations 3
+time step continuity errors : sum local = 6.45009e-09, global = 9.39758e-11, cumulative = -4.59018e-10
+GAMG:  Solving for p, Initial residual = 0.000262625, Final residual = 9.55232e-07, No Iterations 3
+time step continuity errors : sum local = 6.14018e-09, global = 7.94299e-11, cumulative = -3.79588e-10
+GAMG:  Solving for C, Initial residual = 0.009088, Final residual = 1.25489e-10, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 2.94756e-06, Final residual = 1.34204e-18, No Iterations 1
+C in [5.35609e-152, 0.969884]
+M in [0, 0.799968]
+ExecutionTime = 6.86 s  ClockTime = 7 s
+
+deltaT = 0.000615869
+Time = 0.00612659463078
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000259237, Final residual = 9.42006e-07, No Iterations 3
+time step continuity errors : sum local = 6.42969e-09, global = 7.74454e-11, cumulative = -3.02143e-10
+GAMG:  Solving for p, Initial residual = 0.000255888, Final residual = 9.25044e-07, No Iterations 3
+time step continuity errors : sum local = 6.29026e-09, global = 7.61236e-11, cumulative = -2.26019e-10
+GAMG:  Solving for C, Initial residual = 0.00869556, Final residual = 1.63609e-10, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 3.14076e-06, Final residual = 1.65933e-18, No Iterations 1
+C in [1.50514e-148, 0.971399]
+M in [0, 0.799965]
+ExecutionTime = 6.93 s  ClockTime = 7 s
+
+deltaT = 0.000694156
+Time = 0.00682075040257
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000252972, Final residual = 9.20153e-07, No Iterations 3
+time step continuity errors : sum local = 7.02834e-09, global = 8.44563e-11, cumulative = -1.41563e-10
+GAMG:  Solving for p, Initial residual = 0.000249499, Final residual = 9.02595e-07, No Iterations 3
+time step continuity errors : sum local = 6.86904e-09, global = 8.33143e-11, cumulative = -5.82484e-11
+GAMG:  Solving for C, Initial residual = 0.00873871, Final residual = 2.68037e-10, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 3.53956e-06, Final residual = 2.3321e-18, No Iterations 1
+C in [1.9077e-143, 0.972861]
+M in [0, 0.799961]
+ExecutionTime = 7.08 s  ClockTime = 7 s
+
+deltaT = 0.000779386
+Time = 0.00760013671679
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000246719, Final residual = 8.97608e-07, No Iterations 3
+time step continuity errors : sum local = 7.64428e-09, global = 9.16424e-11, cumulative = 3.3394e-11
+GAMG:  Solving for p, Initial residual = 0.000243372, Final residual = 8.80965e-07, No Iterations 3
+time step continuity errors : sum local = 7.47581e-09, global = 9.03446e-11, cumulative = 1.23739e-10
+GAMG:  Solving for C, Initial residual = 0.00871646, Final residual = 4.48057e-10, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 3.97361e-06, Final residual = 3.30254e-18, No Iterations 1
+C in [3.94656e-138, 0.974263]
+M in [0, 0.799956]
+ExecutionTime = 7.13 s  ClockTime = 7 s
+
+deltaT = 0.000884722
+Time = 0.00848485876354
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000240736, Final residual = 8.7604e-07, No Iterations 3
+time step continuity errors : sum local = 8.41127e-09, global = 1.00518e-10, cumulative = 2.24257e-10
+GAMG:  Solving for p, Initial residual = 0.000237502, Final residual = 8.60253e-07, No Iterations 3
+time step continuity errors : sum local = 8.23098e-09, global = 9.91259e-11, cumulative = 3.23383e-10
+GAMG:  Solving for C, Initial residual = 0.00874821, Final residual = 7.85247e-10, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 4.50995e-06, Final residual = 4.81326e-18, No Iterations 1
+C in [1.69867e-132, 0.975619]
+M in [0, 0.799951]
+ExecutionTime = 7.16 s  ClockTime = 7 s
+
+deltaT = 0.00100682
+Time = 0.0094916801385
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000234967, Final residual = 8.55225e-07, No Iterations 3
+time step continuity errors : sum local = 9.28243e-09, global = 1.10625e-10, cumulative = 4.34008e-10
+GAMG:  Solving for p, Initial residual = 0.000231867, Final residual = 8.40413e-07, No Iterations 3
+time step continuity errors : sum local = 9.09072e-09, global = 1.0909e-10, cumulative = 5.43098e-10
+GAMG:  Solving for C, Initial residual = 0.00876415, Final residual = 1.41146e-09, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 5.13146e-06, Final residual = 7.08309e-18, No Iterations 1
+C in [8.94485e-127, 0.976931]
+M in [0, 0.799946]
+ExecutionTime = 7.22 s  ClockTime = 7 s
+
+deltaT = 0.00114831
+Time = 0.0106399870857
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000229418, Final residual = 8.3522e-07, No Iterations 3
+time step continuity errors : sum local = 1.02718e-08, global = 1.22087e-10, cumulative = 6.65186e-10
+GAMG:  Solving for p, Initial residual = 0.000226455, Final residual = 8.21353e-07, No Iterations 3
+time step continuity errors : sum local = 1.00678e-08, global = 1.20385e-10, cumulative = 7.85571e-10
+GAMG:  Solving for C, Initial residual = 0.00876302, Final residual = 2.56524e-09, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 5.85141e-06, Final residual = 1.04941e-17, No Iterations 1
+C in [4.73287e-121, 0.978196]
+M in [0, 0.799939]
+ExecutionTime = 7.26 s  ClockTime = 7 s
+
+deltaT = 0.00131211
+Time = 0.0119520957928
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00022409, Final residual = 8.16001e-07, No Iterations 3
+time step continuity errors : sum local = 1.13938e-08, global = 1.35062e-10, cumulative = 9.20633e-10
+GAMG:  Solving for p, Initial residual = 0.000221255, Final residual = 8.03007e-07, No Iterations 3
+time step continuity errors : sum local = 1.11761e-08, global = 1.33171e-10, cumulative = 1.0538e-09
+GAMG:  Solving for C, Initial residual = 0.00874195, Final residual = 4.68546e-09, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 6.68457e-06, Final residual = 1.56377e-17, No Iterations 1
+C in [2.36291e-115, 0.979416]
+M in [0, 0.799932]
+ExecutionTime = 7.29 s  ClockTime = 7 s
+
+deltaT = 0.0015022
+Time = 0.013454297171
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000218969, Final residual = 7.9753e-07, No Iterations 3
+time step continuity errors : sum local = 1.26694e-08, global = 1.49788e-10, cumulative = 1.20359e-09
+GAMG:  Solving for p, Initial residual = 0.000216251, Final residual = 7.85335e-07, No Iterations 3
+time step continuity errors : sum local = 1.24363e-08, global = 1.47683e-10, cumulative = 1.35128e-09
+GAMG:  Solving for C, Initial residual = 0.00870092, Final residual = 8.63443e-09, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 7.65102e-06, Final residual = 2.34325e-17, No Iterations 1
+C in [1.15406e-109, 0.98059]
+M in [0, 0.799923]
+ExecutionTime = 7.32 s  ClockTime = 7 s
+
+deltaT = 0.00153849
+Time = 0.0149927832035
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000213789, Final residual = 7.78553e-07, No Iterations 3
+time step continuity errors : sum local = 1.25879e-08, global = 1.48842e-10, cumulative = 1.50012e-09
+GAMG:  Solving for p, Initial residual = 0.000211462, Final residual = 7.68807e-07, No Iterations 3
+time step continuity errors : sum local = 1.23919e-08, global = 1.4636e-10, cumulative = 1.64648e-09
+GAMG:  Solving for C, Initial residual = 0.0080083, Final residual = 9.37143e-09, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 7.83346e-06, Final residual = 2.60847e-17, No Iterations 1
+C in [6.86715e-108, 0.981604]
+M in [0, 0.799914]
+ExecutionTime = 7.35 s  ClockTime = 7 s
+
+deltaT = 0.00175007
+Time = 0.0167428523593
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000209252, Final residual = 7.62575e-07, No Iterations 3
+time step continuity errors : sum local = 1.39409e-08, global = 1.63937e-10, cumulative = 1.81041e-09
+GAMG:  Solving for p, Initial residual = 0.000206802, Final residual = 7.51936e-07, No Iterations 3
+time step continuity errors : sum local = 1.37049e-08, global = 1.61598e-10, cumulative = 1.97201e-09
+GAMG:  Solving for C, Initial residual = 0.00802111, Final residual = 1.55325e-08, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 8.908e-06, Final residual = 3.70593e-17, No Iterations 1
+C in [2.40584e-103, 0.982584]
+M in [0, 0.799904]
+ExecutionTime = 7.38 s  ClockTime = 7 s
+
+deltaT = 0.00194491
+Time = 0.0186877610817
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000204674, Final residual = 7.46063e-07, No Iterations 3
+time step continuity errors : sum local = 1.50681e-08, global = 1.76801e-10, cumulative = 2.14881e-09
+GAMG:  Solving for p, Initial residual = 0.000202319, Final residual = 7.36045e-07, No Iterations 3
+time step continuity errors : sum local = 1.48219e-08, global = 1.74246e-10, cumulative = 2.32306e-09
+GAMG:  Solving for C, Initial residual = 0.0078415, Final residual = 2.49639e-08, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 9.89629e-06, Final residual = 5.12013e-17, No Iterations 1
+C in [5.75378e-99, 0.983508]
+M in [0, 0.799893]
+ExecutionTime = 7.41 s  ClockTime = 7 s
+
+deltaT = 0.00220767
+Time = 0.0208954311267
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000200291, Final residual = 7.30354e-07, No Iterations 3
+time step continuity errors : sum local = 1.66473e-08, global = 1.94742e-10, cumulative = 2.5178e-09
+GAMG:  Solving for p, Initial residual = 0.000198, Final residual = 7.20661e-07, No Iterations 3
+time step continuity errors : sum local = 1.63789e-08, global = 1.91999e-10, cumulative = 2.7098e-09
+GAMG:  Solving for C, Initial residual = 0.00777651, Final residual = 4.3751e-08, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.12289e-05, Final residual = 7.42833e-17, No Iterations 1
+C in [3.79584e-94, 0.984398]
+M in [0, 0.79988]
+ExecutionTime = 7.46 s  ClockTime = 7 s
+
+deltaT = 0.00250571
+Time = 0.0234011449562
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000196041, Final residual = 7.15076e-07, No Iterations 3
+time step continuity errors : sum local = 1.83951e-08, global = 2.14627e-10, cumulative = 2.92443e-09
+GAMG:  Solving for p, Initial residual = 0.000193833, Final residual = 7.05855e-07, No Iterations 3
+time step continuity errors : sum local = 1.81065e-08, global = 2.11618e-10, cumulative = 3.13604e-09
+GAMG:  Solving for C, Initial residual = 0.00767957, Final residual = 7.83462e-08, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.27393e-05, Final residual = 1.08471e-16, No Iterations 1
+C in [2.47283e-89, 0.985253]
+M in [0, 0.799866]
+ExecutionTime = 7.48 s  ClockTime = 7 s
+
+deltaT = 0.00285177
+Time = 0.0262529119929
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000191937, Final residual = 7.00323e-07, No Iterations 3
+time step continuity errors : sum local = 2.03902e-08, global = 2.37283e-10, cumulative = 3.37333e-09
+GAMG:  Solving for p, Initial residual = 0.00018981, Final residual = 6.91553e-07, No Iterations 3
+time step continuity errors : sum local = 2.00791e-08, global = 2.33971e-10, cumulative = 3.6073e-09
+GAMG:  Solving for C, Initial residual = 0.0075749, Final residual = 1.42431e-07, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.44915e-05, Final residual = 1.59524e-16, No Iterations 1
+C in [1.39596e-84, 0.986073]
+M in [0, 0.79985]
+ExecutionTime = 7.51 s  ClockTime = 7 s
+
+deltaT = 0.00325073
+Time = 0.0295036404748
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000187972, Final residual = 6.86069e-07, No Iterations 3
+time step continuity errors : sum local = 2.26463e-08, global = 2.62854e-10, cumulative = 3.87015e-09
+GAMG:  Solving for p, Initial residual = 0.000185924, Final residual = 6.77722e-07, No Iterations 3
+time step continuity errors : sum local = 2.23101e-08, global = 2.592e-10, cumulative = 4.12935e-09
+GAMG:  Solving for C, Initial residual = 0.00745579, Final residual = 2.6401e-07, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.65096e-05, Final residual = 2.35755e-16, No Iterations 1
+C in [6.33024e-80, 0.986859]
+M in [0, 0.799831]
+ExecutionTime = 7.54 s  ClockTime = 7 s
+
+deltaT = 0.00343483
+Time = 0.0329384711805
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000184064, Final residual = 6.71915e-07, No Iterations 3
+time step continuity errors : sum local = 2.33098e-08, global = 2.70132e-10, cumulative = 4.39949e-09
+GAMG:  Solving for p, Initial residual = 0.000182176, Final residual = 6.64501e-07, No Iterations 3
+time step continuity errors : sum local = 2.29914e-08, global = 2.66132e-10, cumulative = 4.66562e-09
+GAMG:  Solving for C, Initial residual = 0.00700114, Final residual = 3.35358e-07, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.74333e-05, Final residual = 2.84563e-16, No Iterations 1
+C in [1.46425e-77, 0.98756]
+M in [0, 0.799812]
+ExecutionTime = 7.57 s  ClockTime = 7 s
+
+deltaT = 0.00390717
+Time = 0.0368456435791
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000180426, Final residual = 6.58944e-07, No Iterations 3
+time step continuity errors : sum local = 2.58677e-08, global = 2.9869e-10, cumulative = 4.96431e-09
+GAMG:  Solving for p, Initial residual = 0.000178534, Final residual = 6.51397e-07, No Iterations 3
+time step continuity errors : sum local = 2.5505e-08, global = 2.94563e-10, cumulative = 5.25887e-09
+GAMG:  Solving for C, Initial residual = 0.0069317, Final residual = 5.74711e-07, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 1.9817e-05, Final residual = 4.08005e-16, No Iterations 1
+C in [1.28088e-73, 0.988235]
+M in [0, 0.799789]
+ExecutionTime = 7.59 s  ClockTime = 7 s
+
+deltaT = 0.00437663
+Time = 0.0412222749904
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000176845, Final residual = 6.46037e-07, No Iterations 3
+time step continuity errors : sum local = 2.82629e-08, global = 3.25559e-10, cumulative = 5.58443e-09
+GAMG:  Solving for p, Initial residual = 0.000175014, Final residual = 6.38831e-07, No Iterations 3
+time step continuity errors : sum local = 2.78764e-08, global = 3.21064e-10, cumulative = 5.90549e-09
+GAMG:  Solving for C, Initial residual = 0.00674779, Final residual = 9.39762e-07, No Iterations 1
+DICPCG:  Solving for M, Initial residual = 2.21809e-05, Final residual = 5.74986e-16, No Iterations 1
+C in [7.64755e-70, 0.988875]
+M in [0, 0.799764]
+ExecutionTime = 7.66 s  ClockTime = 7 s
+
+deltaT = 0.00497659
+Time = 0.046198869216
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000173387, Final residual = 6.33601e-07, No Iterations 3
+time step continuity errors : sum local = 3.13605e-08, global = 3.60273e-10, cumulative = 6.26577e-09
+GAMG:  Solving for p, Initial residual = 0.000171606, Final residual = 6.26638e-07, No Iterations 3
+time step continuity errors : sum local = 3.09384e-08, global = 3.55373e-10, cumulative = 6.62114e-09
+GAMG:  Solving for C, Initial residual = 0.00662256, Final residual = 8.44939e-09, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 2.51997e-05, Final residual = 8.3904e-16, No Iterations 1
+C in [-3.02527e-23, 0.98949]
+M in [0, 0.799736]
+ExecutionTime = 7.72 s  ClockTime = 7 s
+
+deltaT = 0.00565391
+Time = 0.0518527821684
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000170031, Final residual = 6.21508e-07, No Iterations 3
+time step continuity errors : sum local = 3.47767e-08, global = 3.98515e-10, cumulative = 7.01965e-09
+GAMG:  Solving for p, Initial residual = 0.000168307, Final residual = 6.14834e-07, No Iterations 3
+time step continuity errors : sum local = 3.4319e-08, global = 3.93128e-10, cumulative = 7.41278e-09
+GAMG:  Solving for C, Initial residual = 0.00647133, Final residual = 1.4777e-08, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 2.86014e-05, Final residual = 1.22707e-15, No Iterations 1
+C in [-3.15017e-16, 0.990078]
+M in [0, 0.799704]
+ExecutionTime = 7.79 s  ClockTime = 7 s
+
+deltaT = 0.00609645
+Time = 0.0579492330468
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000166751, Final residual = 6.09641e-07, No Iterations 3
+time step continuity errors : sum local = 3.66046e-08, global = 4.18592e-10, cumulative = 7.83137e-09
+GAMG:  Solving for p, Initial residual = 0.000165118, Final residual = 6.03454e-07, No Iterations 3
+time step continuity errors : sum local = 3.61461e-08, global = 4.12789e-10, cumulative = 8.24416e-09
+GAMG:  Solving for C, Initial residual = 0.00614063, Final residual = 1.97429e-08, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 3.08055e-05, Final residual = 1.55959e-15, No Iterations 1
+C in [-8.29118e-15, 0.990613]
+M in [0, 0.799669]
+ExecutionTime = 8.09 s  ClockTime = 8 s
+
+deltaT = 0.00693111
+Time = 0.0648803425827
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000163626, Final residual = 5.98427e-07, No Iterations 3
+time step continuity errors : sum local = 4.06569e-08, global = 4.63539e-10, cumulative = 8.7077e-09
+GAMG:  Solving for p, Initial residual = 0.000162018, Final residual = 5.9229e-07, No Iterations 3
+time step continuity errors : sum local = 4.01452e-08, global = 4.57353e-10, cumulative = 9.16505e-09
+GAMG:  Solving for C, Initial residual = 0.00603028, Final residual = 3.18738e-08, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 3.49808e-05, Final residual = 2.24436e-15, No Iterations 1
+C in [-8.31155e-14, 0.991128]
+M in [0, 0.79963]
+ExecutionTime = 8.13 s  ClockTime = 8 s
+
+deltaT = 0.00779487
+Time = 0.0726752106948
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000160569, Final residual = 5.87406e-07, No Iterations 3
+time step continuity errors : sum local = 4.46727e-08, global = 5.08075e-10, cumulative = 9.67313e-09
+GAMG:  Solving for p, Initial residual = 0.000159013, Final residual = 5.81509e-07, No Iterations 3
+time step continuity errors : sum local = 4.41221e-08, global = 5.01327e-10, cumulative = 1.01745e-08
+GAMG:  Solving for C, Initial residual = 0.00584783, Final residual = 4.9493e-08, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 3.92865e-05, Final residual = 3.19053e-15, No Iterations 1
+C in [-5.04705e-13, 0.991616]
+M in [0, 0.799585]
+ExecutionTime = 8.18 s  ClockTime = 8 s
+
+deltaT = 0.00886745
+Time = 0.0815426601549
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000157609, Final residual = 5.76738e-07, No Iterations 3
+time step continuity errors : sum local = 4.96689e-08, global = 5.63443e-10, cumulative = 1.07379e-08
+GAMG:  Solving for p, Initial residual = 0.000156096, Final residual = 5.71034e-07, No Iterations 3
+time step continuity errors : sum local = 4.90662e-08, global = 5.56047e-10, cumulative = 1.12939e-08
+GAMG:  Solving for C, Initial residual = 0.00569988, Final residual = 7.85208e-08, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 4.46241e-05, Final residual = 4.65809e-15, No Iterations 1
+C in [-2.71915e-12, 0.992084]
+M in [0, 0.799535]
+ExecutionTime = 8.22 s  ClockTime = 8 s
+
+deltaT = 0.00963795
+Time = 0.0911806089852
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000154716, Final residual = 5.66285e-07, No Iterations 3
+time step continuity errors : sum local = 5.27682e-08, global = 5.97256e-10, cumulative = 1.18912e-08
+GAMG:  Solving for p, Initial residual = 0.000153266, Final residual = 5.60904e-07, No Iterations 3
+time step continuity errors : sum local = 5.21505e-08, global = 5.89323e-10, cumulative = 1.24805e-08
+GAMG:  Solving for C, Initial residual = 0.00541942, Final residual = 1.02206e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 4.8417e-05, Final residual = 6.03889e-15, No Iterations 1
+C in [-7.1626e-12, 0.992513]
+M in [0, 0.79948]
+ExecutionTime = 8.25 s  ClockTime = 8 s
+
+deltaT = 0.0109636
+Time = 0.102144241753
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000151936, Final residual = 5.56288e-07, No Iterations 3
+time step continuity errors : sum local = 5.8707e-08, global = 6.62621e-10, cumulative = 1.31431e-08
+GAMG:  Solving for p, Initial residual = 0.000150512, Final residual = 5.5099e-07, No Iterations 3
+time step continuity errors : sum local = 5.80209e-08, global = 6.54051e-10, cumulative = 1.37972e-08
+GAMG:  Solving for C, Initial residual = 0.00529567, Final residual = 1.54202e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 5.49724e-05, Final residual = 8.70831e-15, No Iterations 1
+C in [-2.4696e-11, 0.992925]
+M in [0, 0.799418]
+ExecutionTime = 8.29 s  ClockTime = 8 s
+
+deltaT = 0.0123631
+Time = 0.114507377462
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000149222, Final residual = 5.46492e-07, No Iterations 3
+time step continuity errors : sum local = 6.47539e-08, global = 7.29069e-10, cumulative = 1.45263e-08
+GAMG:  Solving for p, Initial residual = 0.000147839, Final residual = 5.41379e-07, No Iterations 3
+time step continuity errors : sum local = 6.40105e-08, global = 7.19701e-10, cumulative = 1.5246e-08
+GAMG:  Solving for C, Initial residual = 0.00511931, Final residual = 2.27424e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 6.18572e-05, Final residual = 1.2442e-14, No Iterations 1
+C in [-8.10292e-11, 0.993317]
+M in [0, 0.799349]
+ExecutionTime = 8.32 s  ClockTime = 8 s
+
+deltaT = 0.0140763
+Time = 0.12858372646
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000146585, Final residual = 5.36984e-07, No Iterations 3
+time step continuity errors : sum local = 7.21365e-08, global = 8.10132e-10, cumulative = 1.60561e-08
+GAMG:  Solving for p, Initial residual = 0.000145241, Final residual = 5.32029e-07, No Iterations 3
+time step continuity errors : sum local = 7.13204e-08, global = 7.99831e-10, cumulative = 1.68559e-08
+GAMG:  Solving for C, Initial residual = 0.00496645, Final residual = 3.42879e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 7.02601e-05, Final residual = 1.81746e-14, No Iterations 1
+C in [-2.68955e-10, 0.993692]
+M in [0, 0.799269]
+ExecutionTime = 8.35 s  ClockTime = 8 s
+
+deltaT = 0.0153845
+Time = 0.143968186815
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00014401, Final residual = 5.27682e-07, No Iterations 3
+time step continuity errors : sum local = 7.71508e-08, global = 8.64422e-10, cumulative = 1.77204e-08
+GAMG:  Solving for p, Initial residual = 0.000142716, Final residual = 5.22955e-07, No Iterations 3
+time step continuity errors : sum local = 7.63014e-08, global = 8.5338e-10, cumulative = 1.85737e-08
+GAMG:  Solving for C, Initial residual = 0.00472052, Final residual = 4.38895e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 7.65794e-05, Final residual = 2.38488e-14, No Iterations 1
+C in [-5.86652e-10, 0.994038]
+M in [0, 0.799183]
+ExecutionTime = 8.38 s  ClockTime = 8 s
+
+deltaT = 0.0175375
+Time = 0.161505704142
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000141523, Final residual = 5.1872e-07, No Iterations 3
+time step continuity errors : sum local = 8.60998e-08, global = 9.62116e-10, cumulative = 1.95358e-08
+GAMG:  Solving for p, Initial residual = 0.000140257, Final residual = 5.14085e-07, No Iterations 3
+time step continuity errors : sum local = 8.51569e-08, global = 9.50074e-10, cumulative = 2.04859e-08
+GAMG:  Solving for C, Initial residual = 0.00459244, Final residual = 6.44422e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 8.70364e-05, Final residual = 3.45347e-14, No Iterations 1
+C in [-1.46479e-09, 0.99437]
+M in [0, 0.799084]
+ExecutionTime = 8.41 s  ClockTime = 8 s
+
+deltaT = 0.0191911
+Time = 0.180696756948
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00013909, Final residual = 5.09925e-07, No Iterations 3
+time step continuity errors : sum local = 9.22466e-08, global = 1.02836e-09, cumulative = 2.15143e-08
+GAMG:  Solving for p, Initial residual = 0.000137867, Final residual = 5.05479e-07, No Iterations 3
+time step continuity errors : sum local = 9.12596e-08, global = 1.01547e-09, cumulative = 2.25298e-08
+GAMG:  Solving for C, Initial residual = 0.00436533, Final residual = 8.1289e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 9.49202e-05, Final residual = 4.53959e-14, No Iterations 1
+C in [-2.89584e-09, 0.994676]
+M in [0, 0.798977]
+ExecutionTime = 8.45 s  ClockTime = 8 s
+
+deltaT = 0.0218485
+Time = 0.202545225981
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000136734, Final residual = 5.01424e-07, No Iterations 3
+time step continuity errors : sum local = 1.0286e-07, global = 1.14368e-09, cumulative = 2.36734e-08
+GAMG:  Solving for p, Initial residual = 0.000135537, Final residual = 4.97069e-07, No Iterations 3
+time step continuity errors : sum local = 1.01767e-07, global = 1.12959e-09, cumulative = 2.4803e-08
+GAMG:  Solving for C, Initial residual = 0.00423937, Final residual = 7.6364e-08, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000107665, Final residual = 6.53954e-14, No Iterations 1
+C in [-6.25907e-10, 0.994971]
+M in [0, 0.798855]
+ExecutionTime = 8.48 s  ClockTime = 8 s
+
+deltaT = 0.0240289
+Time = 0.226574152127
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000134432, Final residual = 4.93093e-07, No Iterations 3
+time step continuity errors : sum local = 1.10812e-07, global = 1.22913e-09, cumulative = 2.60322e-08
+GAMG:  Solving for p, Initial residual = 0.00013327, Final residual = 4.88897e-07, No Iterations 3
+time step continuity errors : sum local = 1.09657e-07, global = 1.21401e-09, cumulative = 2.72462e-08
+GAMG:  Solving for C, Initial residual = 0.00403658, Final residual = 9.55713e-08, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000117915, Final residual = 8.688e-14, No Iterations 1
+C in [-2.36508e-22, 0.995244]
+M in [0, 0.798721]
+ExecutionTime = 8.51 s  ClockTime = 8 s
+
+deltaT = 0.0273352
+Time = 0.253909359248
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000132197, Final residual = 4.85018e-07, No Iterations 3
+time step continuity errors : sum local = 1.2352e-07, global = 1.36655e-09, cumulative = 2.86127e-08
+GAMG:  Solving for p, Initial residual = 0.000131062, Final residual = 4.80916e-07, No Iterations 3
+time step continuity errors : sum local = 1.22243e-07, global = 1.34999e-09, cumulative = 2.99627e-08
+GAMG:  Solving for C, Initial residual = 0.00391111, Final residual = 1.30302e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000133526, Final residual = 1.24771e-13, No Iterations 1
+C in [-4.50097e-22, 0.995507]
+M in [0, 0.798569]
+ExecutionTime = 8.54 s  ClockTime = 8 s
+
+deltaT = 0.0309336
+Time = 0.284842985532
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000130016, Final residual = 4.77128e-07, No Iterations 3
+time step continuity errors : sum local = 1.36989e-07, global = 1.51178e-09, cumulative = 3.14745e-08
+GAMG:  Solving for p, Initial residual = 0.00012891, Final residual = 4.73144e-07, No Iterations 3
+time step continuity errors : sum local = 1.35592e-07, global = 1.4936e-09, cumulative = 3.29681e-08
+GAMG:  Solving for C, Initial residual = 0.0037599, Final residual = 1.74903e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000150326, Final residual = 1.78331e-13, No Iterations 1
+C in [-1.73603e-21, 0.995757]
+M in [0, 0.798398]
+ExecutionTime = 8.58 s  ClockTime = 8 s
+
+deltaT = 0.0342745
+Time = 0.319117500005
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000127889, Final residual = 4.69423e-07, No Iterations 3
+time step continuity errors : sum local = 1.48779e-07, global = 1.63787e-09, cumulative = 3.4606e-08
+GAMG:  Solving for p, Initial residual = 0.000126814, Final residual = 4.65569e-07, No Iterations 3
+time step continuity errors : sum local = 1.47287e-07, global = 1.61826e-09, cumulative = 3.62242e-08
+GAMG:  Solving for C, Initial residual = 0.00358481, Final residual = 2.16284e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000165594, Final residual = 2.40014e-13, No Iterations 1
+C in [-1.00881e-20, 0.995991]
+M in [0, 0.79821]
+ExecutionTime = 8.61 s  ClockTime = 8 s
+
+deltaT = 0.0390205
+Time = 0.358138007994
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00012582, Final residual = 4.61935e-07, No Iterations 3
+time step continuity errors : sum local = 1.66071e-07, global = 1.82355e-09, cumulative = 3.80478e-08
+GAMG:  Solving for p, Initial residual = 0.00012477, Final residual = 4.5817e-07, No Iterations 3
+time step continuity errors : sum local = 1.64421e-07, global = 1.80199e-09, cumulative = 3.98498e-08
+GAMG:  Solving for C, Initial residual = 0.00345991, Final residual = 2.88776e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000187318, Final residual = 3.44345e-13, No Iterations 1
+C in [-7.19802e-20, 0.996215]
+M in [0, 0.797996]
+ExecutionTime = 8.65 s  ClockTime = 8 s
+
+deltaT = 0.0431534
+Time = 0.401291419994
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000123799, Final residual = 4.54609e-07, No Iterations 3
+time step continuity errors : sum local = 1.801e-07, global = 1.97273e-09, cumulative = 4.18225e-08
+GAMG:  Solving for p, Initial residual = 0.000122778, Final residual = 4.50963e-07, No Iterations 3
+time step continuity errors : sum local = 1.78339e-07, global = 1.94949e-09, cumulative = 4.3772e-08
+GAMG:  Solving for C, Initial residual = 0.00329024, Final residual = 3.51989e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000205661, Final residual = 4.60064e-13, No Iterations 1
+C in [-1.49785e-19, 0.996424]
+M in [0, 0.797761]
+ExecutionTime = 8.68 s  ClockTime = 8 s
+
+deltaT = 0.0481642
+Time = 0.449455607381
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000121829, Final residual = 4.47477e-07, No Iterations 3
+time step continuity errors : sum local = 1.97161e-07, global = 2.15412e-09, cumulative = 4.59261e-08
+GAMG:  Solving for p, Initial residual = 0.000120834, Final residual = 4.43925e-07, No Iterations 3
+time step continuity errors : sum local = 1.95255e-07, global = 2.12897e-09, cumulative = 4.80551e-08
+GAMG:  Solving for C, Initial residual = 0.00315142, Final residual = 4.3524e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000227716, Final residual = 6.22694e-13, No Iterations 1
+C in [2.37543e-23, 0.99662]
+M in [0, 0.797501]
+ExecutionTime = 8.72 s  ClockTime = 8 s
+
+deltaT = 0.0545701
+Time = 0.504025671121
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000119909, Final residual = 4.4052e-07, No Iterations 3
+time step continuity errors : sum local = 2.19147e-07, global = 2.38822e-09, cumulative = 5.04433e-08
+GAMG:  Solving for p, Initial residual = 0.000118936, Final residual = 4.37053e-07, No Iterations 3
+time step continuity errors : sum local = 2.17049e-07, global = 2.36061e-09, cumulative = 5.28039e-08
+GAMG:  Solving for C, Initial residual = 0.00302896, Final residual = 5.65143e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000255743, Final residual = 8.77783e-13, No Iterations 1
+C in [5.06895e-22, 0.996808]
+M in [0, 0.797207]
+ExecutionTime = 8.75 s  ClockTime = 8 s
+
+deltaT = 0.0606946
+Time = 0.564720317008
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000118032, Final residual = 4.33717e-07, No Iterations 3
+time step continuity errors : sum local = 2.39159e-07, global = 2.59975e-09, cumulative = 5.54036e-08
+GAMG:  Solving for p, Initial residual = 0.000117084, Final residual = 4.30346e-07, No Iterations 3
+time step continuity errors : sum local = 2.36899e-07, global = 2.56987e-09, cumulative = 5.79735e-08
+GAMG:  Solving for C, Initial residual = 0.00288508, Final residual = 6.89218e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000281655, Final residual = 1.17968e-12, No Iterations 1
+C in [7.13564e-21, 0.996984]
+M in [0, 0.796884]
+ExecutionTime = 8.78 s  ClockTime = 8 s
+
+deltaT = 0.0679062
+Time = 0.632626502717
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000116201, Final residual = 4.27077e-07, No Iterations 3
+time step continuity errors : sum local = 2.62593e-07, global = 2.84722e-09, cumulative = 6.08207e-08
+GAMG:  Solving for p, Initial residual = 0.000115276, Final residual = 4.2379e-07, No Iterations 3
+time step continuity errors : sum local = 2.60138e-07, global = 2.81476e-09, cumulative = 6.36355e-08
+GAMG:  Solving for C, Initial residual = 0.00275975, Final residual = 8.48114e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000311699, Final residual = 1.59615e-12, No Iterations 1
+C in [8.88992e-20, 0.99715]
+M in [0, 0.796524]
+ExecutionTime = 8.9 s  ClockTime = 8 s
+
+deltaT = 0.0770001
+Time = 0.709626553492
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000114414, Final residual = 4.20593e-07, No Iterations 3
+time step continuity errors : sum local = 2.92267e-07, global = 3.16086e-09, cumulative = 6.67963e-08
+GAMG:  Solving for p, Initial residual = 0.000113509, Final residual = 4.17382e-07, No Iterations 3
+time step continuity errors : sum local = 2.89561e-07, global = 3.12515e-09, cumulative = 6.99215e-08
+GAMG:  Solving for C, Initial residual = 0.00264727, Final residual = 1.82173e-07, No Iterations 4
+DICPCG:  Solving for M, Initial residual = 0.000349117, Final residual = 2.23462e-12, No Iterations 1
+C in [-6.45805e-20, 0.997309]
+M in [0, 0.796121]
+ExecutionTime = 8.93 s  ClockTime = 8 s
+
+deltaT = 0.0856627
+Time = 0.795289270332
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000112667, Final residual = 4.1425e-07, No Iterations 3
+time step continuity errors : sum local = 3.19201e-07, global = 3.4434e-09, cumulative = 7.33649e-08
+GAMG:  Solving for p, Initial residual = 0.000111784, Final residual = 4.11124e-07, No Iterations 3
+time step continuity errors : sum local = 3.16281e-07, global = 3.40472e-09, cumulative = 7.67696e-08
+GAMG:  Solving for C, Initial residual = 0.00251727, Final residual = 2.25274e-07, No Iterations 4
+DICPCG:  Solving for M, Initial residual = 0.000382981, Final residual = 2.97259e-12, No Iterations 1
+C in [-2.41869e-12, 0.997458]
+M in [0, 0.795676]
+ExecutionTime = 8.96 s  ClockTime = 9 s
+
+deltaT = 0.0962921
+Time = 0.891581332794
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000110962, Final residual = 4.08056e-07, No Iterations 3
+time step continuity errors : sum local = 3.52309e-07, global = 3.79079e-09, cumulative = 8.05604e-08
+GAMG:  Solving for p, Initial residual = 0.000110098, Final residual = 4.05003e-07, No Iterations 3
+time step continuity errors : sum local = 3.49118e-07, global = 3.74856e-09, cumulative = 8.4309e-08
+GAMG:  Solving for C, Initial residual = 0.00240648, Final residual = 2.86334e-07, No Iterations 4
+DICPCG:  Solving for M, Initial residual = 0.000423927, Final residual = 4.02447e-12, No Iterations 1
+C in [-2.85054e-11, 0.997599]
+M in [0, 0.795182]
+ExecutionTime = 9.01 s  ClockTime = 9 s
+
+deltaT = 0.107696
+Time = 0.99927780542
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000109294, Final residual = 4.01996e-07, No Iterations 3
+time step continuity errors : sum local = 3.86958e-07, global = 4.15294e-09, cumulative = 8.84619e-08
+GAMG:  Solving for p, Initial residual = 0.000108451, Final residual = 3.99017e-07, No Iterations 3
+time step continuity errors : sum local = 3.83489e-07, global = 4.107e-09, cumulative = 9.25689e-08
+GAMG:  Solving for C, Initial residual = 0.00229195, Final residual = 3.59537e-07, No Iterations 4
+DICPCG:  Solving for M, Initial residual = 0.000466143, Final residual = 5.36897e-12, No Iterations 1
+C in [-7.3548e-11, 0.997732]
+M in [0, 0.794637]
+ExecutionTime = 9.04 s  ClockTime = 9 s
+
+deltaT = 0.120675
+Time = 1.1199524541
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000107665, Final residual = 3.96071e-07, No Iterations 3
+time step continuity errors : sum local = 4.25868e-07, global = 4.55879e-09, cumulative = 9.71277e-08
+GAMG:  Solving for p, Initial residual = 0.00010684, Final residual = 3.9316e-07, No Iterations 3
+time step continuity errors : sum local = 4.22088e-07, global = 4.50872e-09, cumulative = 1.01636e-07
+GAMG:  Solving for C, Initial residual = 0.0021839, Final residual = 4.52746e-07, No Iterations 4
+DICPCG:  Solving for M, Initial residual = 0.000512658, Final residual = 7.15225e-12, No Iterations 1
+C in [-9.00538e-11, 0.997857]
+M in [0, 0.794035]
+ExecutionTime = 9.07 s  ClockTime = 9 s
+
+deltaT = 0.135276
+Time = 1.25522835425
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000106072, Final residual = 3.90274e-07, No Iterations 3
+time step continuity errors : sum local = 4.68968e-07, global = 5.00722e-09, cumulative = 1.06644e-07
+GAMG:  Solving for p, Initial residual = 0.000105266, Final residual = 3.87431e-07, No Iterations 3
+time step continuity errors : sum local = 4.64846e-07, global = 4.95262e-09, cumulative = 1.11596e-07
+GAMG:  Solving for C, Initial residual = 0.00207866, Final residual = 5.70336e-07, No Iterations 4
+DICPCG:  Solving for M, Initial residual = 0.000563041, Final residual = 9.49521e-12, No Iterations 1
+C in [-8.43856e-11, 0.997976]
+M in [0, 0.793369]
+ExecutionTime = 9.11 s  ClockTime = 9 s
+
+deltaT = 0.151782
+Time = 1.40701008228
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000104514, Final residual = 3.84604e-07, No Iterations 3
+time step continuity errors : sum local = 5.16979e-07, global = 5.50555e-09, cumulative = 1.17102e-07
+GAMG:  Solving for p, Initial residual = 0.000103726, Final residual = 3.81827e-07, No Iterations 3
+time step continuity errors : sum local = 5.12481e-07, global = 5.44593e-09, cumulative = 1.22548e-07
+GAMG:  Solving for C, Initial residual = 0.00197671, Final residual = 7.22405e-07, No Iterations 4
+DICPCG:  Solving for M, Initial residual = 0.000617731, Final residual = 1.25676e-11, No Iterations 1
+C in [-7.09238e-11, 0.998088]
+M in [0, 0.792636]
+ExecutionTime = 9.14 s  ClockTime = 9 s
+
+deltaT = 0.17042
+Time = 1.57743028449
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00010299, Final residual = 3.79056e-07, No Iterations 3
+time step continuity errors : sum local = 5.70389e-07, global = 6.05854e-09, cumulative = 1.28606e-07
+GAMG:  Solving for p, Initial residual = 0.000102219, Final residual = 3.76342e-07, No Iterations 3
+time step continuity errors : sum local = 5.65473e-07, global = 5.99337e-09, cumulative = 1.346e-07
+GAMG:  Solving for C, Initial residual = 0.00187761, Final residual = 9.19324e-07, No Iterations 4
+DICPCG:  Solving for M, Initial residual = 0.000676779, Final residual = 1.65698e-11, No Iterations 1
+C in [-2.03404e-11, 0.998194]
+M in [0, 0.791827]
+ExecutionTime = 9.17 s  ClockTime = 9 s
+
+deltaT = 0.191518
+Time = 1.76894779845
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.0001015, Final residual = 3.73625e-07, No Iterations 3
+time step continuity errors : sum local = 6.29966e-07, global = 6.67388e-09, cumulative = 1.41274e-07
+GAMG:  Solving for p, Initial residual = 0.000100746, Final residual = 3.70973e-07, No Iterations 3
+time step continuity errors : sum local = 6.24587e-07, global = 6.60258e-09, cumulative = 1.47876e-07
+GAMG:  Solving for C, Initial residual = 0.00178147, Final residual = 3.61342e-07, No Iterations 5
+DICPCG:  Solving for M, Initial residual = 0.000740457, Final residual = 2.17624e-11, No Iterations 1
+C in [-3.70547e-11, 0.998295]
+M in [0, 0.790937]
+ExecutionTime = 9.21 s  ClockTime = 9 s
+
+deltaT = 0.214053
+Time = 1.98300080572
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000100042, Final residual = 3.68308e-07, No Iterations 3
+time step continuity errors : sum local = 6.92068e-07, global = 7.3126e-09, cumulative = 1.55189e-07
+GAMG:  Solving for p, Initial residual = 9.93035e-05, Final residual = 3.65715e-07, No Iterations 3
+time step continuity errors : sum local = 6.86214e-07, global = 7.23497e-09, cumulative = 1.62424e-07
+GAMG:  Solving for C, Initial residual = 0.00168557, Final residual = 4.65199e-07, No Iterations 5
+DICPCG:  Solving for M, Initial residual = 0.000803738, Final residual = 2.79808e-11, No Iterations 1
+C in [-6.23425e-11, 0.998389]
+M in [0, 0.789964]
+ExecutionTime = 9.25 s  ClockTime = 9 s
+
+deltaT = 0.2399
+Time = 2.2229005923
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 9.86153e-05, Final residual = 3.63102e-07, No Iterations 3
+time step continuity errors : sum local = 7.62496e-07, global = 8.03554e-09, cumulative = 1.70459e-07
+GAMG:  Solving for p, Initial residual = 9.78917e-05, Final residual = 3.60566e-07, No Iterations 3
+time step continuity errors : sum local = 7.56104e-07, global = 7.95079e-09, cumulative = 1.7841e-07
+GAMG:  Solving for C, Initial residual = 0.00159547, Final residual = 5.88866e-07, No Iterations 5
+DICPCG:  Solving for M, Initial residual = 0.000872721, Final residual = 3.59313e-11, No Iterations 1
+C in [-2.01176e-11, 0.998478]
+M in [0, 0.788901]
+ExecutionTime = 9.28 s  ClockTime = 9 s
+
+deltaT = 0.267572
+Time = 2.49047288885
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 9.72186e-05, Final residual = 3.58003e-07, No Iterations 3
+time step continuity errors : sum local = 8.36157e-07, global = 8.78852e-09, cumulative = 1.87199e-07
+GAMG:  Solving for p, Initial residual = 9.65096e-05, Final residual = 3.55523e-07, No Iterations 3
+time step continuity errors : sum local = 8.29211e-07, global = 8.69639e-09, cumulative = 1.95895e-07
+GAMG:  Solving for C, Initial residual = 0.0015058, Final residual = 7.21823e-07, No Iterations 5
+DICPCG:  Solving for M, Initial residual = 0.000940598, Final residual = 4.52554e-11, No Iterations 1
+C in [-9.14705e-12, 0.998562]
+M in [0, 0.787746]
+ExecutionTime = 9.31 s  ClockTime = 9 s
+
+deltaT = 0.146687
+Time = 2.63716033134
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 9.58397e-05, Final residual = 3.52954e-07, No Iterations 3
+time step continuity errors : sum local = 4.50679e-07, global = 4.72576e-09, cumulative = 2.00621e-07
+GAMG:  Solving for p, Initial residual = 9.5158e-05, Final residual = 3.5061e-07, No Iterations 3
+time step continuity errors : sum local = 4.47073e-07, global = 4.675e-09, cumulative = 2.05296e-07
+GAMG:  Solving for C, Initial residual = 0.00118138, Final residual = 3.0422e-07, No Iterations 4
+DICPCG:  Solving for M, Initial residual = 0.000494734, Final residual = 8.50951e-12, No Iterations 1
+C in [-7.7484e-12, 0.998602]
+M in [0, 0.787133]
+ExecutionTime = 9.35 s  ClockTime = 9 s
+
+deltaT = 0.0937961
+Time = 2.73095645784
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 9.44951e-05, Final residual = 3.48038e-07, No Iterations 3
+time step continuity errors : sum local = 2.83386e-07, global = 2.96395e-09, cumulative = 2.0826e-07
+GAMG:  Solving for p, Initial residual = 9.38336e-05, Final residual = 3.45782e-07, No Iterations 3
+time step continuity errors : sum local = 2.8117e-07, global = 2.93186e-09, cumulative = 2.11192e-07
+GAMG:  Solving for C, Initial residual = 0.00107577, Final residual = 2.51194e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000308546, Final residual = 1.98808e-12, No Iterations 1
+C in [-6.62062e-12, 0.998625]
+M in [0, 0.786748]
+ExecutionTime = 9.38 s  ClockTime = 9 s
+
+deltaT = 0.079709
+Time = 2.81066549936
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 9.31893e-05, Final residual = 3.43273e-07, No Iterations 3
+time step continuity errors : sum local = 2.36889e-07, global = 2.47054e-09, cumulative = 2.13662e-07
+GAMG:  Solving for p, Initial residual = 9.25342e-05, Final residual = 3.41023e-07, No Iterations 3
+time step continuity errors : sum local = 2.35024e-07, global = 2.44437e-09, cumulative = 2.16106e-07
+GAMG:  Solving for C, Initial residual = 0.00105111, Final residual = 8.85215e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000258252, Final residual = 1.06636e-12, No Iterations 1
+C in [-5.90751e-12, 0.998645]
+M in [0, 0.786425]
+ExecutionTime = 9.41 s  ClockTime = 9 s
+
+deltaT = 0.0696846
+Time = 2.88035011094
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 9.1906e-05, Final residual = 3.38582e-07, No Iterations 3
+time step continuity errors : sum local = 2.03726e-07, global = 2.11888e-09, cumulative = 2.18225e-07
+GAMG:  Solving for p, Initial residual = 9.12623e-05, Final residual = 3.36367e-07, No Iterations 3
+time step continuity errors : sum local = 2.02128e-07, global = 2.09663e-09, cumulative = 2.20322e-07
+GAMG:  Solving for C, Initial residual = 0.000998885, Final residual = 5.2772e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000223114, Final residual = 6.84561e-13, No Iterations 1
+C in [-5.33943e-12, 0.998661]
+M in [0, 0.786146]
+ExecutionTime = 9.45 s  ClockTime = 9 s
+
+deltaT = 0.0801533
+Time = 2.96050340765
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 9.06599e-05, Final residual = 3.34037e-07, No Iterations 3
+time step continuity errors : sum local = 2.30582e-07, global = 2.39084e-09, cumulative = 2.22713e-07
+GAMG:  Solving for p, Initial residual = 9.00143e-05, Final residual = 3.31777e-07, No Iterations 3
+time step continuity errors : sum local = 2.28726e-07, global = 2.36677e-09, cumulative = 2.2508e-07
+GAMG:  Solving for C, Initial residual = 0.00105374, Final residual = 6.822e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000254216, Final residual = 9.26789e-13, No Iterations 1
+C in [-4.76151e-12, 0.998678]
+M in [0, 0.785827]
+ExecutionTime = 9.49 s  ClockTime = 9 s
+
+deltaT = 0.0806222
+Time = 3.04112559468
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 8.94221e-05, Final residual = 3.295e-07, No Iterations 3
+time step continuity errors : sum local = 2.28192e-07, global = 2.35996e-09, cumulative = 2.27439e-07
+GAMG:  Solving for p, Initial residual = 8.87932e-05, Final residual = 3.27315e-07, No Iterations 3
+time step continuity errors : sum local = 2.2639e-07, global = 2.336e-09, cumulative = 2.29776e-07
+GAMG:  Solving for C, Initial residual = 0.00101901, Final residual = 6.87073e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000253111, Final residual = 9.57931e-13, No Iterations 1
+C in [-4.2443e-12, 0.998696]
+M in [0, 0.785508]
+ExecutionTime = 9.55 s  ClockTime = 9 s
+
+deltaT = 0.0731892
+Time = 3.11431484456
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 8.82069e-05, Final residual = 3.25044e-07, No Iterations 3
+time step continuity errors : sum local = 2.03833e-07, global = 2.10257e-09, cumulative = 2.31878e-07
+GAMG:  Solving for p, Initial residual = 8.75967e-05, Final residual = 3.22943e-07, No Iterations 3
+time step continuity errors : sum local = 2.02261e-07, global = 2.08098e-09, cumulative = 2.33959e-07
+GAMG:  Solving for C, Initial residual = 0.000962918, Final residual = 4.98033e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.00022741, Final residual = 7.20904e-13, No Iterations 1
+C in [-3.80199e-12, 0.998711]
+M in [0, 0.785222]
+ExecutionTime = 9.59 s  ClockTime = 9 s
+
+deltaT = 0.0878275
+Time = 3.20214230183
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 8.70323e-05, Final residual = 3.20756e-07, No Iterations 3
+time step continuity errors : sum local = 2.4077e-07, global = 2.47581e-09, cumulative = 2.36435e-07
+GAMG:  Solving for p, Initial residual = 8.64207e-05, Final residual = 3.18613e-07, No Iterations 3
+time step continuity errors : sum local = 2.38865e-07, global = 2.45146e-09, cumulative = 2.38886e-07
+GAMG:  Solving for C, Initial residual = 0.00102691, Final residual = 7.75682e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.00027042, Final residual = 1.10734e-12, No Iterations 1
+C in [-3.27936e-12, 0.998728]
+M in [0, 0.78488]
+ExecutionTime = 9.66 s  ClockTime = 9 s
+
+deltaT = 0.0809415
+Time = 3.28308381133
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 8.58599e-05, Final residual = 3.16446e-07, No Iterations 3
+time step continuity errors : sum local = 2.1837e-07, global = 2.23996e-09, cumulative = 2.41126e-07
+GAMG:  Solving for p, Initial residual = 8.52704e-05, Final residual = 3.14412e-07, No Iterations 3
+time step continuity errors : sum local = 2.16701e-07, global = 2.21735e-09, cumulative = 2.43344e-07
+GAMG:  Solving for C, Initial residual = 0.000955412, Final residual = 6.27668e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000246571, Final residual = 9.17627e-13, No Iterations 1
+C in [-2.781e-12, 0.998743]
+M in [0, 0.784568]
+ExecutionTime = 9.7 s  ClockTime = 9 s
+
+deltaT = 0.0801658
+Time = 3.36324956973
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 8.47198e-05, Final residual = 3.12269e-07, No Iterations 3
+time step continuity errors : sum local = 2.12902e-07, global = 2.17764e-09, cumulative = 2.45521e-07
+GAMG:  Solving for p, Initial residual = 8.41412e-05, Final residual = 3.10267e-07, No Iterations 3
+time step continuity errors : sum local = 2.11282e-07, global = 2.15587e-09, cumulative = 2.47677e-07
+GAMG:  Solving for C, Initial residual = 0.00094458, Final residual = 5.6747e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000241775, Final residual = 8.4644e-13, No Iterations 1
+C in [-2.27064e-12, 0.998758]
+M in [0, 0.784262]
+ExecutionTime = 9.72 s  ClockTime = 9 s
+
+deltaT = 0.0961976
+Time = 3.45944719331
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 8.36086e-05, Final residual = 3.08203e-07, No Iterations 3
+time step continuity errors : sum local = 2.51547e-07, global = 2.56504e-09, cumulative = 2.50242e-07
+GAMG:  Solving for p, Initial residual = 8.30318e-05, Final residual = 3.0618e-07, No Iterations 3
+time step continuity errors : sum local = 2.49598e-07, global = 2.54024e-09, cumulative = 2.52782e-07
+GAMG:  Solving for C, Initial residual = 0.000994618, Final residual = 9.07832e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000287386, Final residual = 1.33688e-12, No Iterations 1
+C in [-1.68306e-12, 0.998775]
+M in [0, 0.783897]
+ExecutionTime = 9.76 s  ClockTime = 9 s
+
+deltaT = 0.113013
+Time = 3.57246065965
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 8.25097e-05, Final residual = 3.04168e-07, No Iterations 3
+time step continuity errors : sum local = 2.90959e-07, global = 2.9587e-09, cumulative = 2.55741e-07
+GAMG:  Solving for p, Initial residual = 8.19444e-05, Final residual = 3.02188e-07, No Iterations 3
+time step continuity errors : sum local = 2.88725e-07, global = 2.93014e-09, cumulative = 2.58671e-07
+GAMG:  Solving for C, Initial residual = 0.00100809, Final residual = 2.19848e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000333987, Final residual = 2.11466e-12, No Iterations 1
+C in [-9.76612e-13, 0.998794]
+M in [0, 0.783472]
+ExecutionTime = 9.84 s  ClockTime = 9 s
+
+deltaT = 0.132115
+Time = 3.70457540285
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000491615, Final residual = 2.71869e-07, No Iterations 5
+time step continuity errors : sum local = 3.03303e-07, global = 2.14593e-08, cumulative = 2.80131e-07
+GAMG:  Solving for p, Initial residual = 0.00023729, Final residual = 4.5356e-07, No Iterations 3
+time step continuity errors : sum local = 5.06513e-07, global = 1.11519e-07, cumulative = 3.91649e-07
+GAMG:  Solving for C, Initial residual = 0.00101613, Final residual = 3.495e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000385596, Final residual = 3.26236e-12, No Iterations 1
+C in [7.45278e-14, 0.998815]
+M in [0, 0.782981]
+ExecutionTime = 9.88 s  ClockTime = 9 s
+
+deltaT = 0.158539
+Time = 3.86311425951
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000984244, Final residual = 9.01615e-07, No Iterations 5
+time step continuity errors : sum local = 1.20746e-06, global = -3.57994e-08, cumulative = 3.5585e-07
+GAMG:  Solving for p, Initial residual = 0.000458266, Final residual = 3.1071e-07, No Iterations 4
+time step continuity errors : sum local = 4.1717e-07, global = -1.12024e-09, cumulative = 3.5473e-07
+GAMG:  Solving for C, Initial residual = 0.00102648, Final residual = 5.89534e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000456147, Final residual = 5.35999e-12, No Iterations 1
+C in [4.79403e-13, 0.998839]
+M in [0, 0.782398]
+ExecutionTime = 9.91 s  ClockTime = 9 s
+
+deltaT = 0.190242
+Time = 4.05335585533
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000262268, Final residual = 9.47119e-07, No Iterations 3
+time step continuity errors : sum local = 1.52362e-06, global = 9.86111e-08, cumulative = 4.53341e-07
+GAMG:  Solving for p, Initial residual = 0.000208146, Final residual = 2.30631e-07, No Iterations 4
+time step continuity errors : sum local = 3.7042e-07, global = -1.53983e-08, cumulative = 4.37942e-07
+GAMG:  Solving for C, Initial residual = 0.00102509, Final residual = 9.93507e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000538246, Final residual = 8.81372e-12, No Iterations 1
+C in [2.18747e-12, 0.998865]
+M in [0, 0.781709]
+ExecutionTime = 9.95 s  ClockTime = 9 s
+
+deltaT = 0.228285
+Time = 4.28164093939
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000181511, Final residual = 8.5148e-07, No Iterations 3
+time step continuity errors : sum local = 1.63851e-06, global = 9.23476e-08, cumulative = 5.3029e-07
+GAMG:  Solving for p, Initial residual = 0.000160097, Final residual = 9.15866e-07, No Iterations 3
+time step continuity errors : sum local = 1.75991e-06, global = 1.23318e-07, cumulative = 6.53608e-07
+GAMG:  Solving for C, Initial residual = 0.00101551, Final residual = 5.15016e-07, No Iterations 4
+DICPCG:  Solving for M, Initial residual = 0.000633252, Final residual = 1.43668e-11, No Iterations 1
+C in [4.63588e-12, 0.998895]
+M in [0, 0.780895]
+ExecutionTime = 10 s  ClockTime = 9 s
+
+deltaT = 0.273939
+Time = 4.5555795619
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000149801, Final residual = 8.11249e-07, No Iterations 3
+time step continuity errors : sum local = 1.86802e-06, global = 1.73055e-07, cumulative = 8.26662e-07
+GAMG:  Solving for p, Initial residual = 0.000139356, Final residual = 7.30623e-07, No Iterations 3
+time step continuity errors : sum local = 1.68013e-06, global = 1.72045e-07, cumulative = 9.98707e-07
+GAMG:  Solving for C, Initial residual = 0.000997873, Final residual = 8.39039e-07, No Iterations 4
+DICPCG:  Solving for M, Initial residual = 0.000742484, Final residual = 2.31842e-11, No Iterations 1
+C in [1.38016e-11, 0.998928]
+M in [0, 0.779937]
+ExecutionTime = 10.04 s  ClockTime = 10 s
+
+deltaT = 0.328711
+Time = 4.88429088211
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000133831, Final residual = 6.40021e-07, No Iterations 3
+time step continuity errors : sum local = 1.76377e-06, global = 1.97977e-07, cumulative = 1.19668e-06
+GAMG:  Solving for p, Initial residual = 0.000127219, Final residual = 5.70182e-07, No Iterations 3
+time step continuity errors : sum local = 1.56933e-06, global = 1.75616e-07, cumulative = 1.3723e-06
+GAMG:  Solving for C, Initial residual = 0.000972237, Final residual = 5.43245e-07, No Iterations 5
+DICPCG:  Solving for M, Initial residual = 0.000867114, Final residual = 3.69813e-11, No Iterations 1
+C in [2.81152e-11, 0.998963]
+M in [0, 0.778814]
+ExecutionTime = 10.07 s  ClockTime = 10 s
+
+deltaT = 0.394461
+Time = 5.27875167969
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000123336, Final residual = 5.05304e-07, No Iterations 3
+time step continuity errors : sum local = 1.66689e-06, global = 1.8336e-07, cumulative = 1.55566e-06
+GAMG:  Solving for p, Initial residual = 0.000118605, Final residual = 4.61849e-07, No Iterations 3
+time step continuity errors : sum local = 1.52171e-06, global = 1.56847e-07, cumulative = 1.71251e-06
+GAMG:  Solving for C, Initial residual = 0.000939014, Final residual = 8.53981e-07, No Iterations 5
+DICPCG:  Solving for M, Initial residual = 0.00100821, Final residual = 5.82332e-11, No Iterations 1
+C in [8.50958e-11, 0.999001]
+M in [0, 0.777502]
+ExecutionTime = 10.11 s  ClockTime = 10 s
+
+deltaT = 0.473363
+Time = 5.75211502553
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00461393, Final residual = 1.83504e-06, No Iterations 5
+time step continuity errors : sum local = 7.2445e-06, global = 2.9334e-07, cumulative = 2.00585e-06
+GAMG:  Solving for p, Initial residual = 0.00170569, Final residual = 3.66251e-07, No Iterations 4
+time step continuity errors : sum local = 1.46078e-06, global = 9.72968e-09, cumulative = 2.01558e-06
+GAMG:  Solving for C, Initial residual = 0.000913374, Final residual = 5.92838e-07, No Iterations 6
+DICPCG:  Solving for M, Initial residual = 0.0011664, Final residual = 9.03661e-11, No Iterations 1
+C in [1.89814e-10, 0.99904]
+M in [0, 0.775976]
+ExecutionTime = 10.15 s  ClockTime = 10 s
+
+deltaT = 0.399583
+Time = 6.15169789212
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.0291627, Final residual = 1.29022e-05, No Iterations 5
+time step continuity errors : sum local = 4.36281e-05, global = -8.35284e-08, cumulative = 1.93205e-06
+GAMG:  Solving for p, Initial residual = 0.0127883, Final residual = 4.91796e-07, No Iterations 5
+time step continuity errors : sum local = 1.9591e-06, global = -4.78659e-08, cumulative = 1.88418e-06
+GAMG:  Solving for C, Initial residual = 0.000862505, Final residual = 7.34275e-07, No Iterations 5
+DICPCG:  Solving for M, Initial residual = 0.0009416, Final residual = 5.39061e-11, No Iterations 1
+C in [3.02688e-10, 0.99907]
+M in [0, 0.774735]
+ExecutionTime = 10.2 s  ClockTime = 10 s
+
+deltaT = 0.219284
+Time = 6.37098206456
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.0111731, Final residual = 2.90273e-06, No Iterations 5
+time step continuity errors : sum local = 6.34265e-06, global = 5.32279e-08, cumulative = 1.93741e-06
+GAMG:  Solving for p, Initial residual = 0.00508443, Final residual = 8.83304e-07, No Iterations 5
+time step continuity errors : sum local = 1.95611e-06, global = 6.77309e-08, cumulative = 2.00514e-06
+GAMG:  Solving for C, Initial residual = 0.000684409, Final residual = 3.27292e-07, No Iterations 4
+DICPCG:  Solving for M, Initial residual = 0.000495541, Final residual = 9.288e-12, No Iterations 1
+C in [3.06623e-10, 0.999085]
+M in [0, 0.774078]
+ExecutionTime = 10.25 s  ClockTime = 10 s
+
+deltaT = 0.14802
+Time = 6.51900204223
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00284546, Final residual = 2.6932e-06, No Iterations 4
+time step continuity errors : sum local = 3.97845e-06, global = 1.44497e-07, cumulative = 2.14964e-06
+GAMG:  Solving for p, Initial residual = 0.00223087, Final residual = 8.86246e-07, No Iterations 5
+time step continuity errors : sum local = 1.28989e-06, global = 2.54929e-09, cumulative = 2.15219e-06
+GAMG:  Solving for C, Initial residual = 0.000617613, Final residual = 3.22941e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.0003265, Final residual = 2.51279e-12, No Iterations 1
+C in [3.17e-10, 0.999094]
+M in [0, 0.773643]
+ExecutionTime = 10.29 s  ClockTime = 10 s
+
+deltaT = 0.108801
+Time = 6.62780308977
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00187358, Final residual = 7.65735e-07, No Iterations 5
+time step continuity errors : sum local = 8.09011e-07, global = -4.82261e-09, cumulative = 2.14737e-06
+GAMG:  Solving for p, Initial residual = 0.00158549, Final residual = 6.58489e-07, No Iterations 5
+time step continuity errors : sum local = 6.88165e-07, global = -4.24327e-09, cumulative = 2.14312e-06
+GAMG:  Solving for C, Initial residual = 0.000573218, Final residual = 5.84769e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000236267, Final residual = 9.3324e-13, No Iterations 1
+C in [3.19845e-10, 0.999101]
+M in [0, 0.773328]
+ExecutionTime = 10.34 s  ClockTime = 10 s
+
+deltaT = 0.113366
+Time = 6.74116940825
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00141876, Final residual = 5.98386e-07, No Iterations 5
+time step continuity errors : sum local = 6.45511e-07, global = -3.92845e-09, cumulative = 2.13919e-06
+GAMG:  Solving for p, Initial residual = 0.00127688, Final residual = 5.18926e-07, No Iterations 5
+time step continuity errors : sum local = 5.55064e-07, global = -3.38082e-09, cumulative = 2.13581e-06
+GAMG:  Solving for C, Initial residual = 0.00059624, Final residual = 5.199e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000243635, Final residual = 9.13413e-13, No Iterations 1
+C in [3.20355e-10, 0.999108]
+M in [0, 0.773002]
+ExecutionTime = 10.38 s  ClockTime = 10 s
+
+deltaT = 0.0704174
+Time = 6.81158680322
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00117055, Final residual = 4.7367e-07, No Iterations 5
+time step continuity errors : sum local = 3.12396e-07, global = -1.59535e-09, cumulative = 2.13422e-06
+GAMG:  Solving for p, Initial residual = 0.00109201, Final residual = 4.20873e-07, No Iterations 5
+time step continuity errors : sum local = 2.75723e-07, global = -1.17498e-09, cumulative = 2.13304e-06
+GAMG:  Solving for C, Initial residual = 0.000481808, Final residual = 1.83589e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000149744, Final residual = 2.5403e-13, No Iterations 1
+C in [3.20086e-10, 0.999112]
+M in [0, 0.772802]
+ExecutionTime = 10.42 s  ClockTime = 10 s
+
+deltaT = 0.075121
+Time = 6.88670781872
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00101114, Final residual = 1.00516e-06, No Iterations 4
+time step continuity errors : sum local = 6.98324e-07, global = 2.84915e-08, cumulative = 2.16153e-06
+GAMG:  Solving for p, Initial residual = 0.000960315, Final residual = 9.48605e-07, No Iterations 4
+time step continuity errors : sum local = 6.55509e-07, global = 2.42625e-08, cumulative = 2.1858e-06
+GAMG:  Solving for C, Initial residual = 0.000518031, Final residual = 1.64992e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000158718, Final residual = 2.52413e-13, No Iterations 1
+C in [3.19558e-10, 0.999117]
+M in [0, 0.772589]
+ExecutionTime = 10.45 s  ClockTime = 10 s
+
+deltaT = 0.0639948
+Time = 6.95070256985
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000894806, Final residual = 8.62329e-07, No Iterations 4
+time step continuity errors : sum local = 5.05098e-07, global = 1.91266e-08, cumulative = 2.20492e-06
+GAMG:  Solving for p, Initial residual = 0.000856372, Final residual = 7.95883e-07, No Iterations 4
+time step continuity errors : sum local = 4.64062e-07, global = 1.6773e-08, cumulative = 2.2217e-06
+GAMG:  Solving for C, Initial residual = 0.000473403, Final residual = 1.15209e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000134342, Final residual = 1.654e-13, No Iterations 1
+C in [3.18924e-10, 0.99912]
+M in [0, 0.772409]
+ExecutionTime = 10.48 s  ClockTime = 10 s
+
+deltaT = 0.073696
+Time = 7.02439858662
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000802939, Final residual = 7.49361e-07, No Iterations 4
+time step continuity errors : sum local = 5.01083e-07, global = 1.70054e-08, cumulative = 2.2387e-06
+GAMG:  Solving for p, Initial residual = 0.000771558, Final residual = 7.02299e-07, No Iterations 4
+time step continuity errors : sum local = 4.67792e-07, global = 1.45409e-08, cumulative = 2.25324e-06
+GAMG:  Solving for C, Initial residual = 0.000509391, Final residual = 1.48102e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000153892, Final residual = 2.25152e-13, No Iterations 1
+C in [3.18067e-10, 0.999125]
+M in [0, 0.772203]
+ExecutionTime = 10.51 s  ClockTime = 10 s
+
+deltaT = 0.0812266
+Time = 7.10562514541
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000728728, Final residual = 6.67726e-07, No Iterations 4
+time step continuity errors : sum local = 4.88451e-07, global = 1.37912e-08, cumulative = 2.26703e-06
+GAMG:  Solving for p, Initial residual = 0.00070141, Final residual = 6.32971e-07, No Iterations 4
+time step continuity errors : sum local = 4.6146e-07, global = 1.13979e-08, cumulative = 2.27843e-06
+GAMG:  Solving for C, Initial residual = 0.000518489, Final residual = 2.00775e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000168648, Final residual = 3.00841e-13, No Iterations 1
+C in [3.16991e-10, 0.999129]
+M in [0, 0.771976]
+ExecutionTime = 10.55 s  ClockTime = 10 s
+
+deltaT = 0.0973658
+Time = 7.20299091801
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000666902, Final residual = 6.06216e-07, No Iterations 4
+time step continuity errors : sum local = 5.28095e-07, global = 1.13946e-08, cumulative = 2.28983e-06
+GAMG:  Solving for p, Initial residual = 0.00064304, Final residual = 5.78921e-07, No Iterations 4
+time step continuity errors : sum local = 5.02805e-07, global = 8.94543e-09, cumulative = 2.29877e-06
+GAMG:  Solving for C, Initial residual = 0.000547021, Final residual = 3.3405e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000200921, Final residual = 4.95344e-13, No Iterations 1
+C in [3.15554e-10, 0.999134]
+M in [0, 0.771706]
+ExecutionTime = 10.58 s  ClockTime = 10 s
+
+deltaT = 0.116839
+Time = 7.31982984514
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000615177, Final residual = 5.57006e-07, No Iterations 4
+time step continuity errors : sum local = 5.78887e-07, global = 8.54542e-09, cumulative = 2.30732e-06
+GAMG:  Solving for p, Initial residual = 0.000593945, Final residual = 5.33944e-07, No Iterations 4
+time step continuity errors : sum local = 5.53422e-07, global = 6.13366e-09, cumulative = 2.31345e-06
+GAMG:  Solving for C, Initial residual = 0.000567362, Final residual = 5.67906e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000239387, Final residual = 8.37816e-13, No Iterations 1
+C in [3.13431e-10, 0.999141]
+M in [0, 0.771384]
+ExecutionTime = 10.61 s  ClockTime = 10 s
+
+deltaT = 0.140208
+Time = 7.46003746963
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000570946, Final residual = 5.15035e-07, No Iterations 4
+time step continuity errors : sum local = 6.38955e-07, global = 5.36144e-09, cumulative = 2.31881e-06
+GAMG:  Solving for p, Initial residual = 0.000551836, Final residual = 4.94391e-07, No Iterations 4
+time step continuity errors : sum local = 6.11838e-07, global = 3.08188e-09, cumulative = 2.32189e-06
+GAMG:  Solving for C, Initial residual = 0.000583588, Final residual = 9.37097e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000284845, Final residual = 1.41199e-12, No Iterations 1
+C in [3.08986e-10, 0.999148]
+M in [0, 0.771001]
+ExecutionTime = 10.67 s  ClockTime = 10 s
+
+deltaT = 0.168245
+Time = 7.62828267933
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000532744, Final residual = 4.77438e-07, No Iterations 4
+time step continuity errors : sum local = 7.07354e-07, global = 1.97429e-09, cumulative = 2.32387e-06
+GAMG:  Solving for p, Initial residual = 0.000515427, Final residual = 4.58487e-07, No Iterations 4
+time step continuity errors : sum local = 6.77743e-07, global = -9.58011e-11, cumulative = 2.32377e-06
+GAMG:  Solving for C, Initial residual = 0.000595505, Final residual = 3.76436e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.00033839, Final residual = 2.36832e-12, No Iterations 1
+C in [3.07052e-10, 0.999156]
+M in [0, 0.770545]
+ExecutionTime = 10.71 s  ClockTime = 10 s
+
+deltaT = 0.201898
+Time = 7.83018071323
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000499607, Final residual = 4.431e-07, No Iterations 4
+time step continuity errors : sum local = 7.84313e-07, global = -1.50932e-09, cumulative = 2.32226e-06
+GAMG:  Solving for p, Initial residual = 0.000483703, Final residual = 4.25487e-07, No Iterations 4
+time step continuity errors : sum local = 7.5156e-07, global = -3.32496e-09, cumulative = 2.31894e-06
+GAMG:  Solving for C, Initial residual = 0.000603087, Final residual = 5.91853e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000401266, Final residual = 3.95084e-12, No Iterations 1
+C in [3.10118e-10, 0.999166]
+M in [0, 0.770003]
+ExecutionTime = 10.74 s  ClockTime = 10 s
+
+deltaT = 0.242272
+Time = 8.07245290716
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00047031, Final residual = 4.11402e-07, No Iterations 4
+time step continuity errors : sum local = 8.70242e-07, global = -5.03664e-09, cumulative = 2.3139e-06
+GAMG:  Solving for p, Initial residual = 0.000456071, Final residual = 3.94909e-07, No Iterations 4
+time step continuity errors : sum local = 8.3372e-07, global = -6.5765e-09, cumulative = 2.30733e-06
+GAMG:  Solving for C, Initial residual = 0.000606041, Final residual = 8.97456e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000474761, Final residual = 6.54759e-12, No Iterations 1
+C in [3.18491e-10, 0.999177]
+M in [0, 0.769362]
+ExecutionTime = 10.82 s  ClockTime = 10 s
+
+deltaT = 0.290727
+Time = 8.36317953986
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000444219, Final residual = 3.82079e-07, No Iterations 4
+time step continuity errors : sum local = 9.66134e-07, global = -8.59755e-09, cumulative = 2.29873e-06
+GAMG:  Solving for p, Initial residual = 0.000431478, Final residual = 3.66711e-07, No Iterations 4
+time step continuity errors : sum local = 9.2557e-07, global = -9.862e-09, cumulative = 2.28887e-06
+GAMG:  Solving for C, Initial residual = 0.00060433, Final residual = 5.26712e-07, No Iterations 4
+DICPCG:  Solving for M, Initial residual = 0.000560293, Final residual = 1.07699e-11, No Iterations 1
+C in [3.5564e-10, 0.99919]
+M in [0, 0.768603]
+ExecutionTime = 10.86 s  ClockTime = 10 s
+
+deltaT = 0.348872
+Time = 8.71205149911
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.0479461, Final residual = 3.90707e-05, No Iterations 4
+time step continuity errors : sum local = 0.000120006, global = -2.45595e-06, cumulative = -1.67081e-07
+GAMG:  Solving for p, Initial residual = 0.0154465, Final residual = 9.04823e-07, No Iterations 5
+time step continuity errors : sum local = 3.33587e-06, global = 1.10897e-07, cumulative = -5.61835e-08
+GAMG:  Solving for C, Initial residual = 0.000714539, Final residual = 4.75099e-07, No Iterations 5
+DICPCG:  Solving for M, Initial residual = 0.000659271, Final residual = 1.75608e-11, No Iterations 1
+C in [4.26946e-10, 0.999204]
+M in [0, 0.767709]
+ExecutionTime = 10.9 s  ClockTime = 10 s
+
+deltaT = 0.17361
+Time = 8.88566108765
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00597897, Final residual = 4.64668e-06, No Iterations 4
+time step continuity errors : sum local = 8.68278e-06, global = 2.55759e-07, cumulative = 1.99576e-07
+GAMG:  Solving for p, Initial residual = 0.00396351, Final residual = 7.46999e-07, No Iterations 5
+time step continuity errors : sum local = 1.36807e-06, global = 1.34223e-08, cumulative = 2.12998e-07
+GAMG:  Solving for C, Initial residual = 0.000462434, Final residual = 6.11272e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000319457, Final residual = 2.71453e-12, No Iterations 1
+C in [4.74816e-10, 0.999211]
+M in [0, 0.767274]
+ExecutionTime = 10.94 s  ClockTime = 10 s
+
+deltaT = 0.121977
+Time = 9.00763773039
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00321123, Final residual = 2.41963e-06, No Iterations 4
+time step continuity errors : sum local = 3.08172e-06, global = 2.99303e-08, cumulative = 2.42928e-07
+GAMG:  Solving for p, Initial residual = 0.00219396, Final residual = 7.14642e-07, No Iterations 5
+time step continuity errors : sum local = 8.98233e-07, global = 1.76363e-08, cumulative = 2.60565e-07
+GAMG:  Solving for C, Initial residual = 0.000443336, Final residual = 7.72952e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000221159, Final residual = 8.07849e-13, No Iterations 1
+C in [5.10936e-10, 0.999215]
+M in [0, 0.766972]
+ExecutionTime = 10.97 s  ClockTime = 10 s
+
+deltaT = 0.122614
+Time = 9.13025159874
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00214105, Final residual = 1.7816e-06, No Iterations 4
+time step continuity errors : sum local = 2.2297e-06, global = 2.21413e-08, cumulative = 2.82706e-07
+GAMG:  Solving for p, Initial residual = 0.00153006, Final residual = 5.9613e-07, No Iterations 5
+time step continuity errors : sum local = 7.38788e-07, global = 1.57294e-08, cumulative = 2.98436e-07
+GAMG:  Solving for C, Initial residual = 0.000458951, Final residual = 5.55864e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000220192, Final residual = 7.08975e-13, No Iterations 1
+C in [5.52117e-10, 0.99922]
+M in [0, 0.766672]
+ExecutionTime = 11.02 s  ClockTime = 10 s
+
+deltaT = 0.147137
+Time = 9.27738824075
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00153322, Final residual = 1.38756e-06, No Iterations 4
+time step continuity errors : sum local = 2.04722e-06, global = 2.35259e-08, cumulative = 3.21961e-07
+GAMG:  Solving for p, Initial residual = 0.00120823, Final residual = 5.03635e-07, No Iterations 5
+time step continuity errors : sum local = 7.37445e-07, global = 1.5179e-08, cumulative = 3.3714e-07
+GAMG:  Solving for C, Initial residual = 0.000483693, Final residual = 6.40465e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000261999, Final residual = 1.12929e-12, No Iterations 1
+C in [6.07305e-10, 0.999225]
+M in [0, 0.766314]
+ExecutionTime = 11.28 s  ClockTime = 11 s
+
+deltaT = 0.176561
+Time = 9.4539493172
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00115537, Final residual = 1.1299e-06, No Iterations 4
+time step continuity errors : sum local = 1.97223e-06, global = 2.71743e-08, cumulative = 3.64315e-07
+GAMG:  Solving for p, Initial residual = 0.000979193, Final residual = 4.33601e-07, No Iterations 5
+time step continuity errors : sum local = 7.52238e-07, global = 1.43092e-08, cumulative = 3.78624e-07
+GAMG:  Solving for C, Initial residual = 0.000494911, Final residual = 9.91027e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000311455, Final residual = 1.89888e-12, No Iterations 1
+C in [6.71267e-10, 0.999231]
+M in [0, 0.765888]
+ExecutionTime = 11.33 s  ClockTime = 11 s
+
+deltaT = 0.144535
+Time = 9.59848462236
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000904709, Final residual = 9.55622e-07, No Iterations 4
+time step continuity errors : sum local = 1.34962e-06, global = 2.21842e-08, cumulative = 4.00808e-07
+GAMG:  Solving for p, Initial residual = 0.000809515, Final residual = 9.64491e-07, No Iterations 4
+time step continuity errors : sum local = 1.35525e-06, global = 2.92721e-08, cumulative = 4.3008e-07
+GAMG:  Solving for C, Initial residual = 0.000443867, Final residual = 6.63497e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000252022, Final residual = 1.14538e-12, No Iterations 1
+C in [7.46252e-10, 0.999236]
+M in [0, 0.765542]
+ExecutionTime = 11.38 s  ClockTime = 11 s
+
+deltaT = 0.132453
+Time = 9.73093755021
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000739687, Final residual = 8.88504e-07, No Iterations 4
+time step continuity errors : sum local = 1.13875e-06, global = 2.27015e-08, cumulative = 4.52782e-07
+GAMG:  Solving for p, Initial residual = 0.000687429, Final residual = 8.29722e-07, No Iterations 4
+time step continuity errors : sum local = 1.0587e-06, global = 2.38449e-08, cumulative = 4.76627e-07
+GAMG:  Solving for C, Initial residual = 0.00043517, Final residual = 4.95895e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000228675, Final residual = 8.25928e-13, No Iterations 1
+C in [8.38483e-10, 0.99924]
+M in [0, 0.765229]
+ExecutionTime = 11.45 s  ClockTime = 11 s
+
+deltaT = 0.15456
+Time = 9.88549732732
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000636257, Final residual = 7.93612e-07, No Iterations 4
+time step continuity errors : sum local = 1.17689e-06, global = 2.60132e-08, cumulative = 5.0264e-07
+GAMG:  Solving for p, Initial residual = 0.000598862, Final residual = 7.49438e-07, No Iterations 4
+time step continuity errors : sum local = 1.1071e-06, global = 2.63312e-08, cumulative = 5.28971e-07
+GAMG:  Solving for C, Initial residual = 0.000458528, Final residual = 6.7889e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.00026454, Final residual = 1.18257e-12, No Iterations 1
+C in [9.66722e-10, 0.999245]
+M in [0, 0.764866]
+ExecutionTime = 11.5 s  ClockTime = 11 s
+
+deltaT = 0.136511
+Time = 10.0220087727
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000564083, Final residual = 7.18885e-07, No Iterations 4
+time step continuity errors : sum local = 9.34636e-07, global = 2.20617e-08, cumulative = 5.51033e-07
+GAMG:  Solving for p, Initial residual = 0.000531097, Final residual = 6.84347e-07, No Iterations 4
+time step continuity errors : sum local = 8.86709e-07, global = 2.18468e-08, cumulative = 5.7288e-07
+GAMG:  Solving for C, Initial residual = 0.000423981, Final residual = 5.34592e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000231344, Final residual = 8.69397e-13, No Iterations 1
+C in [1.10641e-09, 0.999249]
+M in [0, 0.764548]
+ExecutionTime = 11.54 s  ClockTime = 11 s
+
+deltaT = 0.134074
+Time = 10.1560832421
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000507656, Final residual = 6.58522e-07, No Iterations 4
+time step continuity errors : sum local = 8.35361e-07, global = 2.04887e-08, cumulative = 5.93368e-07
+GAMG:  Solving for p, Initial residual = 0.000478132, Final residual = 6.29685e-07, No Iterations 4
+time step continuity errors : sum local = 7.96349e-07, global = 1.99543e-08, cumulative = 6.13323e-07
+GAMG:  Solving for C, Initial residual = 0.000422234, Final residual = 4.78563e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000225202, Final residual = 7.7559e-13, No Iterations 1
+C in [1.27099e-09, 0.999253]
+M in [0, 0.764238]
+ExecutionTime = 11.58 s  ClockTime = 11 s
+
+deltaT = 0.160886
+Time = 10.316969
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000461646, Final residual = 6.07774e-07, No Iterations 4
+time step continuity errors : sum local = 9.19705e-07, global = 2.29241e-08, cumulative = 6.36247e-07
+GAMG:  Solving for p, Initial residual = 0.00043723, Final residual = 5.8253e-07, No Iterations 4
+time step continuity errors : sum local = 8.79072e-07, global = 2.2058e-08, cumulative = 6.58305e-07
+GAMG:  Solving for C, Initial residual = 0.000445296, Final residual = 7.3041e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000268, Final residual = 1.22571e-12, No Iterations 1
+C in [1.49713e-09, 0.999258]
+M in [0, 0.76387]
+ExecutionTime = 11.68 s  ClockTime = 11 s
+
+deltaT = 0.163785
+Time = 10.4807543279
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000424071, Final residual = 5.63755e-07, No Iterations 4
+time step continuity errors : sum local = 8.63806e-07, global = 2.15072e-08, cumulative = 6.79812e-07
+GAMG:  Solving for p, Initial residual = 0.000403993, Final residual = 5.41009e-07, No Iterations 4
+time step continuity errors : sum local = 8.2686e-07, global = 2.05191e-08, cumulative = 7.00331e-07
+GAMG:  Solving for C, Initial residual = 0.000430995, Final residual = 8.08662e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000270204, Final residual = 1.32737e-12, No Iterations 1
+C in [1.76505e-09, 0.999263]
+M in [0, 0.763497]
+ExecutionTime = 11.71 s  ClockTime = 11 s
+
+deltaT = 0.168903
+Time = 10.6496569839
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000393197, Final residual = 5.24744e-07, No Iterations 4
+time step continuity errors : sum local = 8.25066e-07, global = 2.02529e-08, cumulative = 7.20584e-07
+GAMG:  Solving for p, Initial residual = 0.00037616, Final residual = 5.04017e-07, No Iterations 4
+time step continuity errors : sum local = 7.90627e-07, global = 1.92109e-08, cumulative = 7.39795e-07
+GAMG:  Solving for C, Initial residual = 0.000427693, Final residual = 8.5648e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000275893, Final residual = 1.40944e-12, No Iterations 1
+C in [2.08946e-09, 0.999268]
+M in [0, 0.763117]
+ExecutionTime = 11.79 s  ClockTime = 11 s
+
+deltaT = 0.202685
+Time = 10.8523420786
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00036752, Final residual = 4.89777e-07, No Iterations 4
+time step continuity errors : sum local = 9.19895e-07, global = 2.204e-08, cumulative = 7.61835e-07
+GAMG:  Solving for p, Initial residual = 0.000352907, Final residual = 4.70798e-07, No Iterations 4
+time step continuity errors : sum local = 8.82328e-07, global = 2.08297e-08, cumulative = 7.82664e-07
+GAMG:  Solving for C, Initial residual = 0.000444499, Final residual = 3.45863e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000327803, Final residual = 2.2528e-12, No Iterations 1
+C in [2.59184e-09, 0.999273]
+M in [0, 0.762665]
+ExecutionTime = 11.82 s  ClockTime = 11 s
+
+deltaT = 0.209353
+Time = 11.0616950685
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000345988, Final residual = 4.58232e-07, No Iterations 4
+time step continuity errors : sum local = 8.85179e-07, global = 2.0546e-08, cumulative = 8.0321e-07
+GAMG:  Solving for p, Initial residual = 0.000333247, Final residual = 4.40777e-07, No Iterations 4
+time step continuity errors : sum local = 8.49728e-07, global = 1.93777e-08, cumulative = 8.22588e-07
+GAMG:  Solving for C, Initial residual = 0.000430181, Final residual = 3.8209e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000334651, Final residual = 2.52086e-12, No Iterations 1
+C in [3.23602e-09, 0.999279]
+M in [0, 0.762202]
+ExecutionTime = 11.86 s  ClockTime = 11 s
+
+deltaT = 0.224043
+Time = 11.285737662
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000327582, Final residual = 4.29622e-07, No Iterations 4
+time step continuity errors : sum local = 8.84599e-07, global = 1.97838e-08, cumulative = 8.42372e-07
+GAMG:  Solving for p, Initial residual = 0.000316295, Final residual = 4.13548e-07, No Iterations 4
+time step continuity errors : sum local = 8.49872e-07, global = 1.86428e-08, cumulative = 8.61015e-07
+GAMG:  Solving for C, Initial residual = 0.000428902, Final residual = 4.22981e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000353815, Final residual = 2.95008e-12, No Iterations 1
+C in [4.06992e-09, 0.999285]
+M in [0, 0.761713]
+ExecutionTime = 11.89 s  ClockTime = 11 s
+
+deltaT = 0.268858
+Time = 11.554595488
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.0003116, Final residual = 4.03616e-07, No Iterations 4
+time step continuity errors : sum local = 9.93538e-07, global = 2.13276e-08, cumulative = 8.82342e-07
+GAMG:  Solving for p, Initial residual = 0.000301559, Final residual = 3.88809e-07, No Iterations 4
+time step continuity errors : sum local = 9.55356e-07, global = 2.00981e-08, cumulative = 9.0244e-07
+GAMG:  Solving for C, Initial residual = 0.000439023, Final residual = 6.26273e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000419282, Final residual = 4.73644e-12, No Iterations 1
+C in [5.26029e-09, 0.999291]
+M in [0, 0.761133]
+ExecutionTime = 11.96 s  ClockTime = 11 s
+
+deltaT = 0.278649
+Time = 11.8332447662
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000297673, Final residual = 3.79933e-07, No Iterations 4
+time step continuity errors : sum local = 9.65849e-07, global = 1.98479e-08, cumulative = 9.22288e-07
+GAMG:  Solving for p, Initial residual = 0.000288661, Final residual = 3.66309e-07, No Iterations 4
+time step continuity errors : sum local = 9.29614e-07, global = 1.87178e-08, cumulative = 9.41006e-07
+GAMG:  Solving for C, Initial residual = 0.000422246, Final residual = 6.79632e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000428144, Final residual = 5.29962e-12, No Iterations 1
+C in [6.75153e-09, 0.999298]
+M in [0, 0.760539]
+ExecutionTime = 12 s  ClockTime = 11 s
+
+deltaT = 0.299488
+Time = 12.132732852
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000285433, Final residual = 3.58358e-07, No Iterations 4
+time step continuity errors : sum local = 9.75817e-07, global = 1.91642e-08, cumulative = 9.6017e-07
+GAMG:  Solving for p, Initial residual = 0.000277234, Final residual = 3.45833e-07, No Iterations 4
+time step continuity errors : sum local = 9.40168e-07, global = 1.80953e-08, cumulative = 9.78266e-07
+GAMG:  Solving for C, Initial residual = 0.000418165, Final residual = 7.6077e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000453116, Final residual = 6.22192e-12, No Iterations 1
+C in [8.67302e-09, 0.999304]
+M in [0, 0.75991]
+ExecutionTime = 12.04 s  ClockTime = 11 s
+
+deltaT = 0.359398
+Time = 12.4921305548
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000274486, Final residual = 3.38708e-07, No Iterations 4
+time step continuity errors : sum local = 1.10324e-06, global = 2.06856e-08, cumulative = 9.98951e-07
+GAMG:  Solving for p, Initial residual = 0.000266968, Final residual = 3.27202e-07, No Iterations 4
+time step continuity errors : sum local = 1.06409e-06, global = 1.95629e-08, cumulative = 1.01851e-06
+GAMG:  Solving for C, Initial residual = 0.000423177, Final residual = 4.59255e-07, No Iterations 4
+DICPCG:  Solving for M, Initial residual = 0.000535112, Final residual = 9.90466e-12, No Iterations 1
+C in [1.17209e-08, 0.999312]
+M in [0, 0.759166]
+ExecutionTime = 12.09 s  ClockTime = 11 s
+
+deltaT = 0.358392
+Time = 12.8505229493
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000264683, Final residual = 3.20793e-07, No Iterations 4
+time step continuity errors : sum local = 1.03874e-06, global = 1.85861e-08, cumulative = 1.0371e-06
+GAMG:  Solving for p, Initial residual = 0.000257723, Final residual = 9.73095e-07, No Iterations 3
+time step continuity errors : sum local = 3.1462e-06, global = 3.80312e-08, cumulative = 1.07513e-06
+GAMG:  Solving for C, Initial residual = 0.000399789, Final residual = 4.41692e-07, No Iterations 4
+DICPCG:  Solving for M, Initial residual = 0.000523576, Final residual = 9.88355e-12, No Iterations 1
+C in [1.55712e-08, 0.999319]
+M in [0, 0.758437]
+ExecutionTime = 12.14 s  ClockTime = 11 s
+
+deltaT = 0.321372
+Time = 13.1718945205
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000255815, Final residual = 3.40371e-07, No Iterations 4
+time step continuity errors : sum local = 9.8539e-07, global = 1.36351e-08, cumulative = 1.08877e-06
+GAMG:  Solving for p, Initial residual = 0.000249388, Final residual = 8.82572e-07, No Iterations 3
+time step continuity errors : sum local = 2.55127e-06, global = 2.34732e-08, cumulative = 1.11224e-06
+GAMG:  Solving for C, Initial residual = 0.00037719, Final residual = 7.52759e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000460423, Final residual = 6.99821e-12, No Iterations 1
+C in [1.95106e-08, 0.999326]
+M in [0, 0.757795]
+ExecutionTime = 12.17 s  ClockTime = 11 s
+
+deltaT = 0.385639
+Time = 13.5575334954
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000247671, Final residual = 9.61582e-07, No Iterations 3
+time step continuity errors : sum local = 3.33101e-06, global = 5.8101e-08, cumulative = 1.17034e-06
+GAMG:  Solving for p, Initial residual = 0.000241556, Final residual = 9.0431e-07, No Iterations 3
+time step continuity errors : sum local = 3.12822e-06, global = 5.0349e-08, cumulative = 1.22069e-06
+GAMG:  Solving for C, Initial residual = 0.000391074, Final residual = 4.29731e-07, No Iterations 4
+DICPCG:  Solving for M, Initial residual = 0.000543222, Final residual = 1.04725e-11, No Iterations 1
+C in [2.54857e-08, 0.999333]
+M in [0, 0.757037]
+ExecutionTime = 12.2 s  ClockTime = 12 s
+
+deltaT = 0.266175
+Time = 13.8237085337
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000240141, Final residual = 8.82925e-07, No Iterations 3
+time step continuity errors : sum local = 2.10521e-06, global = 3.27036e-08, cumulative = 1.25339e-06
+GAMG:  Solving for p, Initial residual = 0.000234386, Final residual = 8.55852e-07, No Iterations 3
+time step continuity errors : sum local = 2.03794e-06, global = 3.16108e-08, cumulative = 1.285e-06
+GAMG:  Solving for C, Initial residual = 0.000334457, Final residual = 4.21674e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000367283, Final residual = 3.9215e-12, No Iterations 1
+C in [3.03598e-08, 0.999337]
+M in [0, 0.756523]
+ExecutionTime = 12.23 s  ClockTime = 12 s
+
+deltaT = 0.213336
+Time = 14.0370444225
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000233109, Final residual = 8.39715e-07, No Iterations 3
+time step continuity errors : sum local = 1.60048e-06, global = 2.51857e-08, cumulative = 1.31019e-06
+GAMG:  Solving for p, Initial residual = 0.000227771, Final residual = 8.14575e-07, No Iterations 3
+time step continuity errors : sum local = 1.55056e-06, global = 2.42726e-08, cumulative = 1.33446e-06
+GAMG:  Solving for C, Initial residual = 0.000322993, Final residual = 8.85769e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000289957, Final residual = 1.84507e-12, No Iterations 1
+C in [3.46924e-08, 0.999341]
+M in [0, 0.756116]
+ExecutionTime = 12.26 s  ClockTime = 12 s
+
+deltaT = 0.255994
+Time = 14.2930383514
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000226558, Final residual = 8.00073e-07, No Iterations 3
+time step continuity errors : sum local = 1.82516e-06, global = 2.8864e-08, cumulative = 1.36333e-06
+GAMG:  Solving for p, Initial residual = 0.000221591, Final residual = 7.77098e-07, No Iterations 3
+time step continuity errors : sum local = 1.77054e-06, global = 2.77945e-08, cumulative = 1.39112e-06
+GAMG:  Solving for C, Initial residual = 0.000345724, Final residual = 2.84526e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000344056, Final residual = 2.70334e-12, No Iterations 1
+C in [4.05846e-08, 0.999345]
+M in [0, 0.755634]
+ExecutionTime = 12.29 s  ClockTime = 12 s
+
+deltaT = 0.205026
+Time = 14.4980647658
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000220405, Final residual = 7.63975e-07, No Iterations 3
+time step continuity errors : sum local = 1.39237e-06, global = 2.20622e-08, cumulative = 1.41318e-06
+GAMG:  Solving for p, Initial residual = 0.000215789, Final residual = 7.42992e-07, No Iterations 3
+time step continuity errors : sum local = 1.35248e-06, global = 2.12349e-08, cumulative = 1.43442e-06
+GAMG:  Solving for C, Initial residual = 0.000309082, Final residual = 7.16173e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000272021, Final residual = 1.53418e-12, No Iterations 1
+C in [4.57787e-08, 0.999348]
+M in [0, 0.755252]
+ExecutionTime = 12.32 s  ClockTime = 12 s
+
+deltaT = 0.181977
+Time = 14.6800422279
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000214616, Final residual = 7.31051e-07, No Iterations 3
+time step continuity errors : sum local = 1.17974e-06, global = 1.86803e-08, cumulative = 1.4531e-06
+GAMG:  Solving for p, Initial residual = 0.000210317, Final residual = 7.11785e-07, No Iterations 3
+time step continuity errors : sum local = 1.1473e-06, global = 1.79734e-08, cumulative = 1.47107e-06
+GAMG:  Solving for C, Initial residual = 0.000301439, Final residual = 4.95267e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000238884, Final residual = 1.00697e-12, No Iterations 1
+C in [5.08084e-08, 0.999351]
+M in [0, 0.754916]
+ExecutionTime = 12.35 s  ClockTime = 12 s
+
+deltaT = 0.218377
+Time = 14.898419616
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000209158, Final residual = 7.00931e-07, No Iterations 3
+time step continuity errors : sum local = 1.35422e-06, global = 2.13793e-08, cumulative = 1.49245e-06
+GAMG:  Solving for p, Initial residual = 0.000205129, Final residual = 6.83121e-07, No Iterations 3
+time step continuity errors : sum local = 1.31831e-06, global = 2.0565e-08, cumulative = 1.51302e-06
+GAMG:  Solving for C, Initial residual = 0.000320128, Final residual = 7.75229e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000284132, Final residual = 1.53655e-12, No Iterations 1
+C in [5.73396e-08, 0.999355]
+M in [0, 0.754516]
+ExecutionTime = 12.38 s  ClockTime = 12 s
+
+deltaT = 0.227308
+Time = 15.1257276036
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000203978, Final residual = 6.73215e-07, No Iterations 3
+time step continuity errors : sum local = 1.3508e-06, global = 2.122e-08, cumulative = 1.53424e-06
+GAMG:  Solving for p, Initial residual = 0.000200198, Final residual = 6.56754e-07, No Iterations 3
+time step continuity errors : sum local = 1.31631e-06, global = 2.04103e-08, cumulative = 1.55465e-06
+GAMG:  Solving for C, Initial residual = 0.000311009, Final residual = 9.29065e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000292789, Final residual = 1.76386e-12, No Iterations 1
+C in [6.4711e-08, 0.999358]
+M in [0, 0.754104]
+ExecutionTime = 12.41 s  ClockTime = 12 s
+
+deltaT = 0.227944
+Time = 15.353671539
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000199057, Final residual = 6.4768e-07, No Iterations 3
+time step continuity errors : sum local = 1.30033e-06, global = 2.02908e-08, cumulative = 1.57494e-06
+GAMG:  Solving for p, Initial residual = 0.0001955, Final residual = 6.32418e-07, No Iterations 3
+time step continuity errors : sum local = 1.26832e-06, global = 1.95173e-08, cumulative = 1.59445e-06
+GAMG:  Solving for C, Initial residual = 0.000304087, Final residual = 9.35395e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.000290533, Final residual = 1.74831e-12, No Iterations 1
+C in [7.27497e-08, 0.999361]
+M in [0, 0.753695]
+ExecutionTime = 12.44 s  ClockTime = 12 s
+
+deltaT = 0.273533
+Time = 15.6272042615
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000194383, Final residual = 6.2411e-07, No Iterations 3
+time step continuity errors : sum local = 1.50039e-06, global = 2.32256e-08, cumulative = 1.61768e-06
+GAMG:  Solving for p, Initial residual = 0.000191015, Final residual = 6.09879e-07, No Iterations 3
+time step continuity errors : sum local = 1.46463e-06, global = 2.23387e-08, cumulative = 1.64002e-06
+GAMG:  Solving for C, Initial residual = 0.000315134, Final residual = 4.05232e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000345081, Final residual = 2.76621e-12, No Iterations 1
+C in [8.34154e-08, 0.999365]
+M in [0, 0.753208]
+ExecutionTime = 12.47 s  ClockTime = 12 s
+
+deltaT = 0.320692
+Time = 15.9478961105
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000189934, Final residual = 6.0225e-07, No Iterations 3
+time step continuity errors : sum local = 1.69391e-06, global = 2.59686e-08, cumulative = 1.66599e-06
+GAMG:  Solving for p, Initial residual = 0.000186727, Final residual = 5.88987e-07, No Iterations 3
+time step continuity errors : sum local = 1.6549e-06, global = 2.49851e-08, cumulative = 1.69097e-06
+GAMG:  Solving for C, Initial residual = 0.000314682, Final residual = 6.02987e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000399832, Final residual = 4.33916e-12, No Iterations 1
+C in [9.71263e-08, 0.999369]
+M in [0, 0.752644]
+ExecutionTime = 12.53 s  ClockTime = 12 s
+
+deltaT = 0.384844
+Time = 16.3327401032
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000185694, Final residual = 5.81954e-07, No Iterations 3
+time step continuity errors : sum local = 1.96025e-06, global = 2.97299e-08, cumulative = 1.7207e-06
+GAMG:  Solving for p, Initial residual = 0.000182624, Final residual = 5.69547e-07, No Iterations 3
+time step continuity errors : sum local = 1.91653e-06, global = 2.86135e-08, cumulative = 1.74932e-06
+GAMG:  Solving for C, Initial residual = 0.000315026, Final residual = 9.1247e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.000473368, Final residual = 7.15259e-12, No Iterations 1
+C in [1.14999e-07, 0.999374]
+M in [0, 0.751976]
+ExecutionTime = 12.59 s  ClockTime = 12 s
+
+deltaT = 0.461813
+Time = 16.7945528944
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000181635, Final residual = 5.63044e-07, No Iterations 3
+time step continuity errors : sum local = 2.27134e-06, global = 3.4057e-08, cumulative = 1.78337e-06
+GAMG:  Solving for p, Initial residual = 0.000178687, Final residual = 5.51403e-07, No Iterations 3
+time step continuity errors : sum local = 2.22219e-06, global = 3.27827e-08, cumulative = 1.81616e-06
+GAMG:  Solving for C, Initial residual = 0.000311886, Final residual = 5.78752e-07, No Iterations 4
+DICPCG:  Solving for M, Initial residual = 0.000559084, Final residual = 1.17932e-11, No Iterations 1
+C in [1.39529e-07, 0.99938]
+M in [0, 0.751186]
+ExecutionTime = 12.66 s  ClockTime = 12 s
+
+deltaT = 0.554161
+Time = 17.3487139595
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000177742, Final residual = 5.45366e-07, No Iterations 3
+time step continuity errors : sum local = 2.63482e-06, global = 3.90207e-08, cumulative = 1.85518e-06
+GAMG:  Solving for p, Initial residual = 0.000174913, Final residual = 5.34421e-07, No Iterations 3
+time step continuity errors : sum local = 2.57947e-06, global = 3.75727e-08, cumulative = 1.89275e-06
+GAMG:  Solving for C, Initial residual = 0.000306321, Final residual = 8.4981e-07, No Iterations 4
+DICPCG:  Solving for M, Initial residual = 0.000658445, Final residual = 1.92814e-11, No Iterations 1
+C in [1.72257e-07, 0.999386]
+M in [0, 0.750255]
+ExecutionTime = 12.72 s  ClockTime = 12 s
+
+deltaT = 0.664932
+Time = 18.0136455271
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000174004, Final residual = 5.28807e-07, No Iterations 3
+time step continuity errors : sum local = 3.05968e-06, global = 4.47255e-08, cumulative = 1.93747e-06
+GAMG:  Solving for p, Initial residual = 0.000171285, Final residual = 5.18486e-07, No Iterations 3
+time step continuity errors : sum local = 2.99715e-06, global = 4.30793e-08, cumulative = 1.98055e-06
+GAMG:  Solving for C, Initial residual = 0.00029821, Final residual = 6.02289e-07, No Iterations 5
+DICPCG:  Solving for M, Initial residual = 0.000772871, Final residual = 3.1215e-11, No Iterations 1
+C in [2.18063e-07, 0.999394]
+M in [0, 0.74916]
+ExecutionTime = 12.79 s  ClockTime = 12 s
+
+deltaT = 0.797948
+Time = 18.8115930331
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000170411, Final residual = 5.13254e-07, No Iterations 3
+time step continuity errors : sum local = 3.55713e-06, global = 5.12932e-08, cumulative = 2.03185e-06
+GAMG:  Solving for p, Initial residual = 0.000167797, Final residual = 5.03507e-07, No Iterations 3
+time step continuity errors : sum local = 3.48638e-06, global = 4.94224e-08, cumulative = 2.08127e-06
+GAMG:  Solving for C, Initial residual = 0.00028763, Final residual = 8.77822e-07, No Iterations 5
+DICPCG:  Solving for M, Initial residual = 0.000903879, Final residual = 4.99934e-11, No Iterations 1
+C in [2.79595e-07, 0.999401]
+M in [0, 0.747878]
+ExecutionTime = 12.85 s  ClockTime = 12 s
+
+deltaT = 0.957537
+Time = 19.7691300403
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000166954, Final residual = 4.9862e-07, No Iterations 3
+time step continuity errors : sum local = 4.13931e-06, global = 5.88502e-08, cumulative = 2.14012e-06
+GAMG:  Solving for p, Initial residual = 0.000164442, Final residual = 4.89403e-07, No Iterations 3
+time step continuity errors : sum local = 4.05914e-06, global = 5.67248e-08, cumulative = 2.19684e-06
+GAMG:  Solving for C, Initial residual = 0.000274529, Final residual = 6.72094e-07, No Iterations 6
+DICPCG:  Solving for M, Initial residual = 0.00105251, Final residual = 7.90592e-11, No Iterations 1
+C in [3.66398e-07, 0.99941]
+M in [0, 0.746382]
+ExecutionTime = 13.25 s  ClockTime = 13 s
+
+deltaT = 1.14898
+Time = 20.9181129896
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000163623, Final residual = 4.84832e-07, No Iterations 3
+time step continuity errors : sum local = 4.82096e-06, global = 6.75489e-08, cumulative = 2.26439e-06
+GAMG:  Solving for p, Initial residual = 0.000161209, Final residual = 4.76094e-07, No Iterations 3
+time step continuity errors : sum local = 4.72991e-06, global = 6.51349e-08, cumulative = 2.32953e-06
+GAMG:  Solving for C, Initial residual = 0.000259057, Final residual = 9.7993e-07, No Iterations 6
+DICPCG:  Solving for M, Initial residual = 0.00121954, Final residual = 1.23238e-10, No Iterations 1
+C in [4.82838e-07, 0.999419]
+M in [0, 0.744646]
+ExecutionTime = 13.28 s  ClockTime = 13 s
+
+deltaT = 1.37869
+Time = 22.2968040092
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000160411, Final residual = 4.71809e-07, No Iterations 3
+time step continuity errors : sum local = 5.61957e-06, global = 7.75701e-08, cumulative = 2.4071e-06
+GAMG:  Solving for p, Initial residual = 0.000158091, Final residual = 4.63511e-07, No Iterations 3
+time step continuity errors : sum local = 5.51598e-06, global = 7.48287e-08, cumulative = 2.48193e-06
+GAMG:  Solving for C, Initial residual = 0.00024132, Final residual = 7.9451e-07, No Iterations 7
+DICPCG:  Solving for M, Initial residual = 0.00140539, Final residual = 1.89242e-10, No Iterations 1
+C in [6.46186e-07, 0.999429]
+M in [0, 0.742641]
+ExecutionTime = 13.32 s  ClockTime = 13 s
+
+deltaT = 1.65405
+Time = 23.9508507942
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000157313, Final residual = 4.59485e-07, No Iterations 3
+time step continuity errors : sum local = 6.55459e-06, global = 8.91069e-08, cumulative = 2.57103e-06
+GAMG:  Solving for p, Initial residual = 0.000155086, Final residual = 4.51594e-07, No Iterations 3
+time step continuity errors : sum local = 6.43658e-06, global = 8.59942e-08, cumulative = 2.65703e-06
+GAMG:  Solving for C, Initial residual = 0.000221642, Final residual = 6.69559e-07, No Iterations 8
+DICPCG:  Solving for M, Initial residual = 0.00160954, Final residual = 2.86772e-10, No Iterations 1
+C in [8.73156e-07, 0.99944]
+M in [0, 0.740339]
+ExecutionTime = 13.36 s  ClockTime = 13 s
+
+deltaT = 1.98449
+Time = 25.9353397783
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000154321, Final residual = 4.47802e-07, No Iterations 3
+time step continuity errors : sum local = 7.65124e-06, global = 1.02415e-07, cumulative = 2.75944e-06
+GAMG:  Solving for p, Initial residual = 0.000152186, Final residual = 4.40283e-07, No Iterations 3
+time step continuity errors : sum local = 7.51655e-06, global = 9.88803e-08, cumulative = 2.85832e-06
+GAMG:  Solving for C, Initial residual = 0.000200367, Final residual = 9.54628e-07, No Iterations 8
+DICPCG:  Solving for M, Initial residual = 0.00183131, Final residual = 4.26624e-10, No Iterations 1
+C in [1.16812e-06, 0.99945]
+M in [0, 0.737714]
+ExecutionTime = 13.39 s  ClockTime = 13 s
+
+deltaT = 2.38112
+Time = 28.3164621368
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000151431, Final residual = 4.36707e-07, No Iterations 3
+time step continuity errors : sum local = 8.93828e-06, global = 1.17778e-07, cumulative = 2.9761e-06
+GAMG:  Solving for p, Initial residual = 0.000149382, Final residual = 4.29532e-07, No Iterations 3
+time step continuity errors : sum local = 8.78429e-06, global = 1.13763e-07, cumulative = 3.08986e-06
+GAMG:  Solving for C, Initial residual = 0.000177933, Final residual = 8.23846e-07, No Iterations 9
+DICPCG:  Solving for M, Initial residual = 0.00206901, Final residual = 6.22269e-10, No Iterations 1
+C in [1.54981e-06, 0.99946]
+M in [0, 0.73474]
+ExecutionTime = 13.43 s  ClockTime = 13 s
+
+deltaT = 2.85735
+Time = 31.1738089671
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000148638, Final residual = 4.26156e-07, No Iterations 3
+time step continuity errors : sum local = 1.04499e-05, global = 1.35527e-07, cumulative = 3.22539e-06
+GAMG:  Solving for p, Initial residual = 0.00014667, Final residual = 4.193e-07, No Iterations 3
+time step continuity errors : sum local = 1.02736e-05, global = 1.30966e-07, cumulative = 3.35636e-06
+GAMG:  Solving for C, Initial residual = 0.000154979, Final residual = 7.23324e-07, No Iterations 10
+DICPCG:  Solving for M, Initial residual = 0.0023202, Final residual = 8.8888e-10, No Iterations 1
+C in [2.02068e-06, 0.99947]
+M in [0, 0.731395]
+ExecutionTime = 13.47 s  ClockTime = 13 s
+
+deltaT = 3.42827
+Time = 34.6020762015
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000145936, Final residual = 4.16109e-07, No Iterations 3
+time step continuity errors : sum local = 1.22229e-05, global = 1.56003e-07, cumulative = 3.51236e-06
+GAMG:  Solving for p, Initial residual = 0.000144046, Final residual = 4.09546e-07, No Iterations 3
+time step continuity errors : sum local = 1.20207e-05, global = 1.50821e-07, cumulative = 3.66318e-06
+GAMG:  Solving for C, Initial residual = 0.000132129, Final residual = 9.60068e-07, No Iterations 10
+DICPCG:  Solving for M, Initial residual = 0.00258091, Final residual = 1.24139e-09, No Iterations 1
+C in [2.5551e-06, 0.999479]
+M in [0, 0.727663]
+ExecutionTime = 13.5 s  ClockTime = 13 s
+
+deltaT = 3.99261
+Time = 38.5946830591
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00014332, Final residual = 4.06526e-07, No Iterations 3
+time step continuity errors : sum local = 1.38855e-05, global = 1.74389e-07, cumulative = 3.83757e-06
+GAMG:  Solving for p, Initial residual = 0.000141504, Final residual = 4.00241e-07, No Iterations 3
+time step continuity errors : sum local = 1.36603e-05, global = 1.68673e-07, cumulative = 4.00624e-06
+GAMG:  Solving for C, Initial residual = 0.000109597, Final residual = 7.64313e-07, No Iterations 11
+DICPCG:  Solving for M, Initial residual = 0.00276296, Final residual = 1.56466e-09, No Iterations 1
+C in [3.1152e-06, 0.999487]
+M in [0, 0.723656]
+ExecutionTime = 13.55 s  ClockTime = 13 s
+
+deltaT = 4.33789
+Time = 42.9325701687
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000140785, Final residual = 3.97372e-07, No Iterations 3
+time step continuity errors : sum local = 1.47241e-05, global = 1.8195e-07, cumulative = 4.18819e-06
+GAMG:  Solving for p, Initial residual = 0.00013904, Final residual = 3.91345e-07, No Iterations 3
+time step continuity errors : sum local = 1.44898e-05, global = 1.76068e-07, cumulative = 4.36426e-06
+GAMG:  Solving for C, Initial residual = 8.8645e-05, Final residual = 7.36076e-07, No Iterations 11
+DICPCG:  Solving for M, Initial residual = 0.00273949, Final residual = 1.5962e-09, No Iterations 1
+C in [3.62455e-06, 0.999493]
+M in [0, 0.719667]
+ExecutionTime = 13.61 s  ClockTime = 13 s
+
+deltaT = 4.79389
+Time = 47.7264615835
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00013833, Final residual = 3.88619e-07, No Iterations 3
+time step continuity errors : sum local = 1.58896e-05, global = 1.93189e-07, cumulative = 4.55745e-06
+GAMG:  Solving for p, Initial residual = 0.00013665, Final residual = 3.82836e-07, No Iterations 3
+time step continuity errors : sum local = 1.56415e-05, global = 1.87029e-07, cumulative = 4.74448e-06
+GAMG:  Solving for C, Initial residual = 7.20417e-05, Final residual = 7.15466e-07, No Iterations 11
+DICPCG:  Solving for M, Initial residual = 0.00276159, Final residual = 1.66881e-09, No Iterations 1
+C in [4.07181e-06, 0.999499]
+M in [0, 0.715634]
+ExecutionTime = 13.66 s  ClockTime = 13 s
+
+deltaT = 5.62959
+Time = 53.3560551468
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000135949, Final residual = 3.80239e-07, No Iterations 3
+time step continuity errors : sum local = 1.82303e-05, global = 2.18067e-07, cumulative = 4.96255e-06
+GAMG:  Solving for p, Initial residual = 0.000134332, Final residual = 3.74683e-07, No Iterations 3
+time step continuity errors : sum local = 1.79508e-05, global = 2.1121e-07, cumulative = 5.17376e-06
+GAMG:  Solving for C, Initial residual = 5.84948e-05, Final residual = 7.75338e-07, No Iterations 11
+DICPCG:  Solving for M, Initial residual = 0.00295941, Final residual = 2.06228e-09, No Iterations 1
+C in [4.47416e-06, 0.999503]
+M in [0, 0.711299]
+ExecutionTime = 13.71 s  ClockTime = 13 s
+
+deltaT = 6.60455
+Time = 59.9606062545
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000133639, Final residual = 3.72204e-07, No Iterations 3
+time step continuity errors : sum local = 2.09052e-05, global = 2.46022e-07, cumulative = 5.41978e-06
+GAMG:  Solving for p, Initial residual = 0.000132081, Final residual = 3.66862e-07, No Iterations 3
+time step continuity errors : sum local = 2.05903e-05, global = 2.38395e-07, cumulative = 5.65817e-06
+GAMG:  Solving for C, Initial residual = 4.63286e-05, Final residual = 8.00196e-07, No Iterations 11
+DICPCG:  Solving for M, Initial residual = 0.00315407, Final residual = 2.55369e-09, No Iterations 1
+C in [4.8202e-06, 0.999507]
+M in [0, 0.706669]
+ExecutionTime = 13.75 s  ClockTime = 13 s
+
+deltaT = 6.62929
+Time = 66.5898935087
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000131397, Final residual = 3.64491e-07, No Iterations 3
+time step continuity errors : sum local = 2.05193e-05, global = 2.37578e-07, cumulative = 5.89575e-06
+GAMG:  Solving for p, Initial residual = 0.000129894, Final residual = 3.59349e-07, No Iterations 3
+time step continuity errors : sum local = 2.02156e-05, global = 2.30318e-07, cumulative = 6.12607e-06
+GAMG:  Solving for C, Initial residual = 3.54293e-05, Final residual = 8.05493e-07, No Iterations 10
+DICPCG:  Solving for M, Initial residual = 0.00285366, Final residual = 2.05103e-09, No Iterations 1
+C in [5.059e-06, 0.99951]
+M in [0, 0.702466]
+ExecutionTime = 13.8 s  ClockTime = 13 s
+
+deltaT = 6.30966
+Time = 72.8995544132
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00012922, Final residual = 3.57079e-07, No Iterations 3
+time step continuity errors : sum local = 1.9106e-05, global = 2.17643e-07, cumulative = 6.34371e-06
+GAMG:  Solving for p, Initial residual = 0.00012777, Final residual = 3.52125e-07, No Iterations 3
+time step continuity errors : sum local = 1.88279e-05, global = 2.11088e-07, cumulative = 6.5548e-06
+GAMG:  Solving for C, Initial residual = 2.74626e-05, Final residual = 7.51166e-07, No Iterations 9
+DICPCG:  Solving for M, Initial residual = 0.00246222, Final residual = 1.39189e-09, No Iterations 1
+C in [5.20932e-06, 0.999511]
+M in [0, 0.698828]
+ExecutionTime = 13.84 s  ClockTime = 13 s
+
+deltaT = 7.56889
+Time = 80.4684394895
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000127104, Final residual = 3.4995e-07, No Iterations 3
+time step continuity errors : sum local = 2.24305e-05, global = 2.51395e-07, cumulative = 6.8062e-06
+GAMG:  Solving for p, Initial residual = 0.000125703, Final residual = 3.45175e-07, No Iterations 3
+time step continuity errors : sum local = 2.21093e-05, global = 2.43931e-07, cumulative = 7.05013e-06
+GAMG:  Solving for C, Initial residual = 2.23451e-05, Final residual = 7.6512e-07, No Iterations 9
+DICPCG:  Solving for M, Initial residual = 0.00271737, Final residual = 1.7826e-09, No Iterations 1
+C in [5.33976e-06, 0.999513]
+M in [0, 0.694806]
+ExecutionTime = 13.88 s  ClockTime = 13 s
+
+deltaT = 9.07096
+Time = 89.5393971197
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000125047, Final residual = 3.43086e-07, No Iterations 3
+time step continuity errors : sum local = 2.63188e-05, global = 2.9023e-07, cumulative = 7.34036e-06
+GAMG:  Solving for p, Initial residual = 0.000123691, Final residual = 3.3848e-07, No Iterations 3
+time step continuity errors : sum local = 2.59481e-05, global = 2.81738e-07, cumulative = 7.62209e-06
+GAMG:  Solving for C, Initial residual = 1.80812e-05, Final residual = 9.73237e-07, No Iterations 8
+DICPCG:  Solving for M, Initial residual = 0.00298659, Final residual = 2.41515e-09, No Iterations 1
+C in [5.46338e-06, 0.999514]
+M in [0, 0.690382]
+ExecutionTime = 13.93 s  ClockTime = 13 s
+
+deltaT = 9.04758
+Time = 98.5869759931
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000123046, Final residual = 3.3647e-07, No Iterations 3
+time step continuity errors : sum local = 2.57104e-05, global = 2.78972e-07, cumulative = 7.90107e-06
+GAMG:  Solving for p, Initial residual = 0.000121733, Final residual = 3.32027e-07, No Iterations 3
+time step continuity errors : sum local = 2.53541e-05, global = 2.70929e-07, cumulative = 8.17199e-06
+GAMG:  Solving for C, Initial residual = 1.43707e-05, Final residual = 9.24401e-07, No Iterations 7
+DICPCG:  Solving for M, Initial residual = 0.00270722, Final residual = 1.96134e-09, No Iterations 1
+C in [5.51077e-06, 0.999515]
+M in [0, 0.686364]
+ExecutionTime = 13.96 s  ClockTime = 13 s
+
+deltaT = 10.675
+Time = 109.2620157
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000121097, Final residual = 3.30089e-07, No Iterations 3
+time step continuity errors : sum local = 2.97207e-05, global = 3.17328e-07, cumulative = 8.48932e-06
+GAMG:  Solving for p, Initial residual = 0.000119828, Final residual = 3.25799e-07, No Iterations 3
+time step continuity errors : sum local = 2.93153e-05, global = 3.08312e-07, cumulative = 8.79763e-06
+GAMG:  Solving for C, Initial residual = 1.1534e-05, Final residual = 8.14801e-07, No Iterations 7
+DICPCG:  Solving for M, Initial residual = 0.00292631, Final residual = 2.40348e-09, No Iterations 1
+C in [5.50488e-06, 0.999516]
+M in [0, 0.682015]
+ExecutionTime = 14 s  ClockTime = 13 s
+
+deltaT = 12.8336
+Time = 122.095611231
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.0001192, Final residual = 3.23929e-07, No Iterations 3
+time step continuity errors : sum local = 3.50182e-05, global = 3.67929e-07, cumulative = 9.16556e-06
+GAMG:  Solving for p, Initial residual = 0.000117971, Final residual = 3.19784e-07, No Iterations 3
+time step continuity errors : sum local = 3.4548e-05, global = 3.57629e-07, cumulative = 9.52319e-06
+GAMG:  Solving for C, Initial residual = 9.87675e-06, Final residual = 8.84108e-07, No Iterations 6
+DICPCG:  Solving for M, Initial residual = 0.0032117, Final residual = 3.22272e-09, No Iterations 1
+C in [5.47897e-06, 0.999516]
+M in [0, 0.67724]
+ExecutionTime = 14.05 s  ClockTime = 13 s
+
+deltaT = 15.389
+Time = 137.484568703
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000117351, Final residual = 3.17977e-07, No Iterations 3
+time step continuity errors : sum local = 4.11667e-05, global = 4.2566e-07, cumulative = 9.94885e-06
+GAMG:  Solving for p, Initial residual = 0.000116163, Final residual = 3.13971e-07, No Iterations 3
+time step continuity errors : sum local = 4.06224e-05, global = 4.13919e-07, cumulative = 1.03628e-05
+GAMG:  Solving for C, Initial residual = 8.83584e-06, Final residual = 8.87289e-07, No Iterations 5
+DICPCG:  Solving for M, Initial residual = 0.00349143, Final residual = 4.22572e-09, No Iterations 1
+C in [5.4189e-06, 0.999517]
+M in [0, 0.672047]
+ExecutionTime = 14.07 s  ClockTime = 13 s
+
+deltaT = 18.4176
+Time = 155.902203976
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.00011555, Final residual = 3.12221e-07, No Iterations 3
+time step continuity errors : sum local = 4.83162e-05, global = 4.91679e-07, cumulative = 1.08544e-05
+GAMG:  Solving for p, Initial residual = 0.000114399, Final residual = 3.08349e-07, No Iterations 3
+time step continuity errors : sum local = 4.76872e-05, global = 4.78317e-07, cumulative = 1.13328e-05
+GAMG:  Solving for C, Initial residual = 8.30351e-06, Final residual = 8.61198e-07, No Iterations 4
+DICPCG:  Solving for M, Initial residual = 0.00375917, Final residual = 5.39083e-09, No Iterations 1
+C in [5.32214e-06, 0.999517]
+M in [0, 0.666452]
+ExecutionTime = 14.1 s  ClockTime = 13 s
+
+deltaT = 22.0775
+Time = 177.979753951
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000113795, Final residual = 3.06652e-07, No Iterations 3
+time step continuity errors : sum local = 5.6814e-05, global = 5.69043e-07, cumulative = 1.19018e-05
+GAMG:  Solving for p, Initial residual = 0.000112679, Final residual = 3.02908e-07, No Iterations 3
+time step continuity errors : sum local = 5.60859e-05, global = 5.53806e-07, cumulative = 1.24556e-05
+GAMG:  Solving for C, Initial residual = 8.0974e-06, Final residual = 8.38945e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.00402317, Final residual = 6.76262e-09, No Iterations 1
+C in [5.20286e-06, 0.999517]
+M in [0, 0.660462]
+ExecutionTime = 14.14 s  ClockTime = 13 s
+
+deltaT = 26.5273
+Time = 204.50704268
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000112083, Final residual = 3.01261e-07, No Iterations 3
+time step continuity errors : sum local = 6.69829e-05, global = 6.60361e-07, cumulative = 1.3116e-05
+GAMG:  Solving for p, Initial residual = 0.000111002, Final residual = 2.97638e-07, No Iterations 3
+time step continuity errors : sum local = 6.61374e-05, global = 6.42939e-07, cumulative = 1.37589e-05
+GAMG:  Solving for C, Initial residual = 8.11806e-06, Final residual = 8.74042e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.00428368, Final residual = 8.37406e-09, No Iterations 1
+C in [5.08028e-06, 0.999517]
+M in [0, 0.654082]
+ExecutionTime = 14.16 s  ClockTime = 13 s
+
+deltaT = 31.7336
+Time = 236.24062172
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000110413, Final residual = 2.96037e-07, No Iterations 3
+time step continuity errors : sum local = 7.86452e-05, global = 7.63211e-07, cumulative = 1.45221e-05
+GAMG:  Solving for p, Initial residual = 0.000109366, Final residual = 2.92529e-07, No Iterations 3
+time step continuity errors : sum local = 7.76671e-05, global = 7.43372e-07, cumulative = 1.52655e-05
+GAMG:  Solving for C, Initial residual = 8.34155e-06, Final residual = 8.01601e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.00450718, Final residual = 1.00609e-08, No Iterations 1
+C in [4.92336e-06, 0.999517]
+M in [0, 0.647367]
+ExecutionTime = 14.2 s  ClockTime = 13 s
+
+deltaT = 38.2245
+Time = 274.46516011
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000108783, Final residual = 2.90972e-07, No Iterations 3
+time step continuity errors : sum local = 9.30008e-05, global = 8.88471e-07, cumulative = 1.6154e-05
+GAMG:  Solving for p, Initial residual = 0.000107769, Final residual = 9.90053e-07, No Iterations 2
+time step continuity errors : sum local = 0.000316256, global = 7.35436e-06, cumulative = 2.35083e-05
+GAMG:  Solving for C, Initial residual = 8.532e-06, Final residual = 7.45273e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.00474495, Final residual = 1.21006e-08, No Iterations 1
+C in [4.74988e-06, 0.999517]
+M in [0, 0.640296]
+ExecutionTime = 14.22 s  ClockTime = 13 s
+
+deltaT = 45.5553
+Time = 320.020431889
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000107316, Final residual = 7.85488e-07, No Iterations 2
+time step continuity errors : sum local = 0.000298863, global = 1.77871e-06, cumulative = 2.5287e-05
+GAMG:  Solving for p, Initial residual = 0.000106231, Final residual = 9.34053e-07, No Iterations 2
+time step continuity errors : sum local = 0.000355173, global = 6.98104e-06, cumulative = 3.22681e-05
+GAMG:  Solving for C, Initial residual = 8.77895e-06, Final residual = 7.04655e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.00490893, Final residual = 1.39433e-08, No Iterations 1
+C in [4.57016e-06, 0.999517]
+M in [0, 0.633051]
+ExecutionTime = 14.25 s  ClockTime = 13 s
+
+deltaT = 54.6663
+Time = 374.686758024
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000105673, Final residual = 8.4775e-07, No Iterations 2
+time step continuity errors : sum local = 0.000386615, global = 5.35741e-06, cumulative = 3.76255e-05
+GAMG:  Solving for p, Initial residual = 0.000104716, Final residual = 8.93658e-07, No Iterations 2
+time step continuity errors : sum local = 0.000407313, global = 6.84782e-06, cumulative = 4.44733e-05
+GAMG:  Solving for C, Initial residual = 8.95222e-06, Final residual = 7.07254e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.00508926, Final residual = 1.61341e-08, No Iterations 1
+C in [4.39101e-06, 0.999517]
+M in [0, 0.625622]
+ExecutionTime = 14.27 s  ClockTime = 13 s
+
+deltaT = 65.8227
+Time = 440.509477248
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000104155, Final residual = 8.5125e-07, No Iterations 2
+time step continuity errors : sum local = 0.000466904, global = 7.3499e-06, cumulative = 5.18232e-05
+GAMG:  Solving for p, Initial residual = 0.000103229, Final residual = 8.69627e-07, No Iterations 2
+time step continuity errors : sum local = 0.000476714, global = 7.44382e-06, cumulative = 5.9267e-05
+GAMG:  Solving for C, Initial residual = 9.21998e-06, Final residual = 8.14782e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.00526892, Final residual = 1.86669e-08, No Iterations 1
+C in [4.21478e-06, 0.999517]
+M in [0, 0.617972]
+ExecutionTime = 14.3 s  ClockTime = 13 s
+
+deltaT = 78.9873
+Time = 519.496740317
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000102673, Final residual = 8.43537e-07, No Iterations 2
+time step continuity errors : sum local = 0.000554587, global = 9.08782e-06, cumulative = 6.83548e-05
+GAMG:  Solving for p, Initial residual = 0.000101775, Final residual = 8.51783e-07, No Iterations 2
+time step continuity errors : sum local = 0.000559698, global = 8.33949e-06, cumulative = 7.66943e-05
+GAMG:  Solving for C, Initial residual = 9.60602e-06, Final residual = 9.87235e-07, No Iterations 2
+DICPCG:  Solving for M, Initial residual = 0.00541015, Final residual = 2.11904e-08, No Iterations 1
+C in [4.04211e-06, 0.999517]
+M in [0, 0.610169]
+ExecutionTime = 14.33 s  ClockTime = 14 s
+
+deltaT = 93.3486
+Time = 612.845323944
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 0.000101226, Final residual = 8.32871e-07, No Iterations 2
+time step continuity errors : sum local = 0.000646421, global = 1.08064e-05, cumulative = 8.75007e-05
+GAMG:  Solving for p, Initial residual = 0.000100354, Final residual = 8.36401e-07, No Iterations 2
+time step continuity errors : sum local = 0.000648805, global = 9.34694e-06, cumulative = 9.68476e-05
+GAMG:  Solving for C, Initial residual = 9.97789e-06, Final residual = 9.12447e-07, No Iterations 3
+DICPCG:  Solving for M, Initial residual = 0.00544751, Final residual = 2.28824e-08, No Iterations 1
+C in [3.87271e-06, 0.999517]
+M in [0, 0.602374]
+ExecutionTime = 14.35 s  ClockTime = 14 s
+
+deltaT = 110.635
+Time = 723.480682316
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 9.98125e-05, Final residual = 8.21308e-07, No Iterations 2
+time step continuity errors : sum local = 0.000754671, global = 1.27405e-05, cumulative = 0.000109588
+GAMG:  Solving for p, Initial residual = 9.89665e-05, Final residual = 8.22276e-07, No Iterations 2
+time step continuity errors : sum local = 0.000755152, global = 1.06144e-05, cumulative = 0.000120203
+GAMG:  Solving for C, Initial residual = 9.91328e-06, Final residual = 8.53224e-07, No Iterations 4
+DICPCG:  Solving for M, Initial residual = 0.00549277, Final residual = 2.47675e-08, No Iterations 1
+C in [3.75456e-06, 0.999517]
+M in [0, 0.59459]
+ExecutionTime = 14.38 s  ClockTime = 14 s
+
+deltaT = 130.751
+Time = 854.231560393
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 9.84309e-05, Final residual = 8.09485e-07, No Iterations 2
+time step continuity errors : sum local = 0.000878101, global = 1.48757e-05, cumulative = 0.000135078
+GAMG:  Solving for p, Initial residual = 9.76095e-05, Final residual = 8.08942e-07, No Iterations 2
+time step continuity errors : sum local = 0.000877046, global = 1.21047e-05, cumulative = 0.000147183
+GAMG:  Solving for C, Initial residual = 9.84432e-06, Final residual = 9.50567e-07, No Iterations 4
+DICPCG:  Solving for M, Initial residual = 0.00551644, Final residual = 2.66213e-08, No Iterations 1
+C in [3.64525e-06, 0.999516]
+M in [0, 0.586862]
+ExecutionTime = 14.41 s  ClockTime = 14 s
+
+deltaT = 152.543
+Time = 1006.77425148
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 9.70805e-05, Final residual = 7.97655e-07, No Iterations 2
+time step continuity errors : sum local = 0.00100841, global = 1.7073e-05, cumulative = 0.000164256
+GAMG:  Solving for p, Initial residual = 9.62824e-05, Final residual = 7.96192e-07, No Iterations 2
+time step continuity errors : sum local = 0.00100604, global = 1.36939e-05, cumulative = 0.00017795
+GAMG:  Solving for C, Initial residual = 9.93016e-06, Final residual = 9.28309e-07, No Iterations 5
+DICPCG:  Solving for M, Initial residual = 0.00546522, Final residual = 2.766e-08, No Iterations 1
+C in [3.56368e-06, 0.999516]
+M in [0, 0.579311]
+ExecutionTime = 14.43 s  ClockTime = 14 s
+
+deltaT = 185.23
+Time = 1192.00466209
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 9.57594e-05, Final residual = 7.85939e-07, No Iterations 2
+time step continuity errors : sum local = 0.00120526, global = 2.03407e-05, cumulative = 0.000198291
+GAMG:  Solving for p, Initial residual = 9.4984e-05, Final residual = 7.83913e-07, No Iterations 2
+time step continuity errors : sum local = 0.00120153, global = 1.61782e-05, cumulative = 0.000214469
+GAMG:  Solving for C, Initial residual = 9.7844e-06, Final residual = 9.01793e-07, No Iterations 6
+DICPCG:  Solving for M, Initial residual = 0.00564903, Final residual = 3.20717e-08, No Iterations 1
+C in [3.49526e-06, 0.999516]
+M in [0, 0.571636]
+ExecutionTime = 14.47 s  ClockTime = 14 s
+
+deltaT = 218.909
+Time = 1410.91332917
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 9.44664e-05, Final residual = 7.74398e-07, No Iterations 2
+time step continuity errors : sum local = 0.00140203, global = 2.35484e-05, cumulative = 0.000238017
+GAMG:  Solving for p, Initial residual = 9.37129e-05, Final residual = 7.72034e-07, No Iterations 2
+time step continuity errors : sum local = 0.00139704, global = 1.8645e-05, cumulative = 0.000256662
+GAMG:  Solving for C, Initial residual = 9.99539e-06, Final residual = 9.99819e-07, No Iterations 6
+DICPCG:  Solving for M, Initial residual = 0.00566207, Final residual = 3.47388e-08, No Iterations 1
+C in [3.39303e-06, 0.999515]
+M in [0, 0.564098]
+ExecutionTime = 14.5 s  ClockTime = 14 s
+
+deltaT = 273.636
+Time = 1684.54916303
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 9.32016e-05, Final residual = 7.63059e-07, No Iterations 2
+time step continuity errors : sum local = 0.00172513, global = 2.88092e-05, cumulative = 0.000285471
+GAMG:  Solving for p, Initial residual = 9.24692e-05, Final residual = 7.60508e-07, No Iterations 2
+time step continuity errors : sum local = 0.00171849, global = 2.27633e-05, cumulative = 0.000308235
+GAMG:  Solving for C, Initial residual = 1.0103e-05, Final residual = 8.79036e-07, No Iterations 8
+DICPCG:  Solving for M, Initial residual = 0.00600853, Final residual = 4.34411e-08, No Iterations 1
+C in [3.33648e-06, 0.999515]
+M in [0, 0.556297]
+ExecutionTime = 14.55 s  ClockTime = 14 s
+
+deltaT = 319.242
+Time = 2003.79096919
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 9.19637e-05, Final residual = 7.51941e-07, No Iterations 2
+time step continuity errors : sum local = 0.00198134, global = 3.28817e-05, cumulative = 0.000341116
+GAMG:  Solving for p, Initial residual = 9.12515e-05, Final residual = 7.49297e-07, No Iterations 2
+time step continuity errors : sum local = 0.00197339, global = 2.59663e-05, cumulative = 0.000367083
+GAMG:  Solving for C, Initial residual = 1.05043e-05, Final residual = 9.73351e-07, No Iterations 8
+DICPCG:  Solving for M, Initial residual = 0.00590147, Final residual = 4.51333e-08, No Iterations 1
+C in [3.22758e-06, 0.999514]
+M in [0, 0.548866]
+ExecutionTime = 14.58 s  ClockTime = 14 s
+
+deltaT = 399.052
+Time = 2402.84322689
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 9.07526e-05, Final residual = 7.4105e-07, No Iterations 2
+time step continuity errors : sum local = 0.00243839, global = 4.02061e-05, cumulative = 0.000407289
+GAMG:  Solving for p, Initial residual = 9.00588e-05, Final residual = 7.38379e-07, No Iterations 2
+time step continuity errors : sum local = 0.00242841, global = 3.17591e-05, cumulative = 0.000439048
+GAMG:  Solving for C, Initial residual = 1.04364e-05, Final residual = 9.77718e-07, No Iterations 9
+DICPCG:  Solving for M, Initial residual = 0.00622959, Final residual = 5.56939e-08, No Iterations 1
+C in [3.13819e-06, 0.999514]
+M in [0, 0.541314]
+ExecutionTime = 14.62 s  ClockTime = 14 s
+
+deltaT = 399.052
+Time = 2801.89548459
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 8.95666e-05, Final residual = 7.30385e-07, No Iterations 2
+time step continuity errors : sum local = 0.00240095, global = 3.93329e-05, cumulative = 0.000478381
+GAMG:  Solving for p, Initial residual = 8.88906e-05, Final residual = 7.27733e-07, No Iterations 2
+time step continuity errors : sum local = 0.00239107, global = 3.10914e-05, cumulative = 0.000509472
+GAMG:  Solving for C, Initial residual = 1.09687e-05, Final residual = 9.87196e-07, No Iterations 10
+DICPCG:  Solving for M, Initial residual = 0.00520071, Final residual = 3.81092e-08, No Iterations 1
+C in [3.0459e-06, 0.999513]
+M in [0, 0.535292]
+ExecutionTime = 14.66 s  ClockTime = 14 s
+
+deltaT = 399.052
+Time = 3200.9477423
+
+PIMPLE: iteration 1
+GAMG:  Solving for p, Initial residual = 8.84049e-05, Final residual = 7.19946e-07, No Iterations 2
+time step continuity errors : sum local = 0.00236435, global = 3.84868e-05, cumulative = 0.000547959
+GAMG:  Solving for p, Initial residual = 8.77463e-05, Final residual = 7.17342e-07, No Iterations 2
+time step continuity errors : sum local = 0.00235468, global = 3.04489e-05, cumulative = 0.000578408

@@ -1,0 +1,53 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    location    "system";
+    object      topoSetDict;
+}
+
+actions
+(
+ {
+   name    inoculum;
+   type    cellSet;
+   action  new;
+   source  labelToCell;
+   value
+     (
+      32637
+      32620
+      32488
+      32712
+      32370
+      32456
+      32690
+      32719
+      32452
+      32642
+      32746
+      32677
+      32446
+      32754
+      32646
+      32417
+      32493
+      32753
+      32731
+      32540
+      32454
+      32487
+      32400
+      32525
+      32666
+      32449
+      32659
+      32630
+      32613
+      32529
+      32483
+      32334
+      );
+ }
+ );

@@ -1,0 +1,71 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2406                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : 630d60de3b-20240620 OPENFOAM=2406 version=v2406
+Arch   : "LSB;label=32;scalar=64"
+Exec   : inoculumGenerator -patch bottom -nbcells 32 -xmin 0.00012096
+Date   : Aug 05 2025
+Time   : 00:52:59
+Host   : Andres
+PID    : 4232
+I/O    : uncollated
+Case   : /home/andres/hito2/casos/2d-parallel
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+box: [0.00012096,inf] [-inf,inf] [-inf,inf]
+
+Create time
+
+Create mesh for time = 0
+
+Patch: bottom
+type            patch;
+nFaces          512;
+startFace       65472;
+
+214
+269
+250
+306
+401
+123
+504
+301
+371
+93
+75
+369
+97
+133
+119
+374
+357
+182
+146
+159
+506
+452
+429
+118
+297
+134
+332
+384
+127
+456
+507
+448
+
+32 cells inoculated in system/topoSetDict
+
+End
+
